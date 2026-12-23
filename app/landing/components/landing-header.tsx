@@ -18,9 +18,7 @@ export default function LandingHeader() {
       </Link>
 
       <div className="flex items-center gap-4">
-        <span className="hidden text-sm text-[#947A65] sm:block">
-          {t("tagline")}
-        </span>
+        
 
         <LanguageSwitcher />
       </div>

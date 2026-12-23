@@ -13,9 +13,9 @@ export default function FeaturesSection() {
               <Icon className="size-7" />
             </div>
 
-            <h3 className="font-bold text-[#68432F]">{title}</h3>
+            <h3 className="font-bold text-[#68432F] text-xl">{title}</h3>
 
-            <p className="mt-2 max-w-xs text-sm leading-relaxed text-[#947A65]">
+            <p className="mt-2 max-w-xs text-md leading-relaxed text-[#947A65]">
               {description}
             </p>
           </div>
