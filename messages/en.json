@@ -1,0 +1,18 @@
+{
+  "Landing": {
+    "tagline": "A little personality quiz",
+    "badge": "DISCOVER YOUR INNER PASTRY",
+    "title": "What's your pastry personality?",
+    "description": "Are you sweet, flaky, a little dramatic or simply irresistible? Take our fun little quiz and discover which pastry matches your personality!",
+    "start": "Let's get started",
+    "duration": "8 questions · 2 minutes · 1 pastry personality"
+  },
+  "Features": {
+    "questions": "Fun questions",
+    "questionsDescription": "Answer quirky questions about your personality.",
+    "result": "Unique result",
+    "resultDescription": "Discover the pastry that matches your vibe.",
+    "certificate": "Your pastry ID",
+    "certificateDescription": "Create and share your very own pastry identity card."
+  }
+}

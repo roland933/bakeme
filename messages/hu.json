@@ -1,0 +1,18 @@
+{
+  "Landing": {
+    "tagline": "Egy kis személyiségteszt",
+    "badge": "ISMERD MEG A PÉKSÜTI ÉNED!",
+    "title": "Milyen péksüti lennél?",
+    "description": "Édes, leveles, kicsit drámai vagy egyszerűen ellenállhatatlan? Töltsd ki a vidám kvízünket, és fedezd fel, melyik péksüti illik hozzád!",
+    "start": "Kezdjük!",
+    "duration": "8 kérdés · 2 perc · 1 péksüti személyiség"
+  },
+  "Features": {
+    "questions": "Vidám kérdések",
+    "questionsDescription": "Válaszolj a személyiségeddel kapcsolatos érdekes kérdésekre.",
+    "result": "Egyedi eredmény",
+    "resultDescription": "Fedezd fel, melyik péksüti illik hozzád.",
+    "certificate": "Péksüti igazolvány",
+    "certificateDescription": "Készítsd el és oszd meg saját péksüti igazolványodat."
+  }
+}
