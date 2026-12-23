@@ -14,5 +14,80 @@
     "resultDescription": "Discover the pastry that matches your vibe.",
     "certificate": "Your pastry ID",
     "certificateDescription": "Create and share your very own pastry identity card."
+  },
+
+  "Quiz": {
+    "q1": {
+      "question": "You're about to leave home when you realize something isn't right. What happens?",
+      "answers": {
+        "a": "I go back to check everything. Then once more. Just to be safe.",
+        "b": "I'm already late, so this is officially a problem for future me.",
+        "c": "I try to fix it while naturally providing a running commentary.",
+        "d": "I improvise. Life's too short to have a plan for everything."
+      }
+    },
+    "q2": {
+      "question": "Your friend texts you: \"I've got an idea...\" What worries you the most?",
+      "answers": {
+        "a": "That it's another 14-hour event I'm somehow expected to organize.",
+        "b": "That it involves some kind of emotional processing.",
+        "c": "That I'll once again be the only sober person in the group.",
+        "d": "That the idea is actually brilliant and I won't be able to say no."
+      }
+    },
+    "q3": {
+      "question": "If your life were a reality show, what would it be called?",
+      "answers": {
+        "a": "\"Relax, I've got everything under control\" — has absolutely nothing under control.",
+        "b": "\"Too Many Thoughts, Not Enough Sleep.\"",
+        "c": "\"I Know Everyone, But Nobody Knows Where I Am.\"",
+        "d": "\"I Didn't Start It, But I'll Finish It.\""
+      }
+    },
+    "q4": {
+      "question": "Someone says: \"We need to talk.\" What's going through your head?",
+      "answers": {
+        "a": "I mentally replay every mistake I've made in the last 10 years.",
+        "b": "Sure. But first, I'd like a lawyer.",
+        "c": "It's probably something minor. Probably. Right.",
+        "d": "Finally! I was starting to get bored."
+      }
+    },
+    "q5": {
+      "question": "You're standing in a bakery window display, and everyone is staring at you. Why?",
+      "answers": {
+        "a": "Because I look absolutely perfect, and even the display window knows it.",
+        "b": "Because someone has misunderstood my personality. Again.",
+        "c": "Because everyone wants me, but I'm already taken. By my coffee.",
+        "d": "Because I did something I probably shouldn't have. Totally worth it, though."
+      }
+    },
+    "q6": {
+      "question": "You open your phone and find 47 unread messages. What do you do?",
+      "answers": {
+        "a": "I reply to everyone. Someone needs to bring order to this chaos.",
+        "b": "I check the notifications, then disappear for another three days.",
+        "c": "I read them all, but I've already replied to everyone in my head.",
+        "d": "I send a meme. That answers everything."
+      }
+    },
+    "q7": {
+      "question": "If you had unlimited power for one day, what would you do with it?",
+      "answers": {
+        "a": "Make everyone arrive on time. No exceptions.",
+        "b": "Ban unnecessary drama. Except mine.",
+        "c": "Give everyone a little extra kindness. For free.",
+        "d": "Change the rules. Then see what happens."
+      }
+    },
+    "q8": {
+      "question": "The universe sends you an unmistakable sign. What's your reaction?",
+      "answers": {
+        "a": "Thanks, but could I get a more detailed user manual?",
+        "b": "Is this actually serious? Because I have a few questions.",
+        "c": "I knew it! I've always felt something was coming.",
+        "d": "I'll believe it when I get it in writing."
+      }
+    }
   }
 }

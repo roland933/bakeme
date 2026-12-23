@@ -14,5 +14,84 @@
     "resultDescription": "Fedezd fel, melyik péksüti illik hozzád.",
     "certificate": "Péksüti igazolvány",
     "certificateDescription": "Készítsd el és oszd meg saját péksüti igazolványodat."
+  },
+
+    "Quiz": {
+      "q1": {
+        "question": "Épp indulnál otthonról, amikor rájössz, hogy valami nincs rendben. Mi történik?",
+        "answers": {
+          "a": "Visszamegyek még egyszer ellenőrizni mindent. Aztán még egyszer. A biztonság kedvéért.",
+          "b": "Már elkéstem, úgyhogy mostantól ez a probléma a jövőbeli énemé.",
+          "c": "Megpróbálom megoldani, közben természetesen kommentálom az egész helyzetet.",
+          "d": "Rögtönzök. Az élet túl rövid ahhoz, hogy mindenre legyen tervem."
+        }
+      },
+      "q2": {
+        "question": "A barátod azt írja: „Van egy ötletem…” Mitől tartasz leginkább?",
+        "answers": {
+          "a": "Hogy az ötlet megint egy 14 órás program, amit én szervezzek meg.",
+          "b": "Hogy valami olyat akar, amiből érzelmi feldolgozás lesz.",
+          "c": "Hogy megint én leszek az egyetlen józan ember a társaságban.",
+          "d": "Hogy ez az ötlet valójában zseniális, és most megint nem fogok tudni nemet mondani."
+        }
+      },
+      "q3": {
+        "question": "Ha az életed egy reality show lenne, mi lenne a címe?",
+        "answers": {
+          "a": "„Nyugi, mindent kézben tartok” – nem tart semmit kézben.",
+          "b": "„Túl sok gondolat, túl kevés alvás.”",
+          "c": "„Mindenkit ismerek, de senki sem tudja, hol vagyok.”",
+          "d": "„Nem én kezdtem, de én fogom befejezni.”"
+        }
+      },
+      "q4": {
+        "question": "Valaki azt mondja: „Beszélnünk kell.” Mi történik a fejedben?",
+        "answers": {
+          "a": "Végigpörgetem az elmúlt 10 év összes hibáját.",
+          "b": "Rendben. De előbb szeretnék egy ügyvédet.",
+          "c": "Biztos valami apróság. Biztos. Persze.",
+          "d": "Végre! Már kezdtem unatkozni."
+        }
+      },
+      "q5": {
+        "question": "Egy pékség kirakatában állsz, és mindenki téged néz. Miért?",
+        "answers": {
+          "a": "Mert tökéletesen nézek ki, és ezt a kirakat is tudja.",
+          "b": "Mert valaki megint félreértette a személyiségemet.",
+          "c": "Mert mindenki engem akar, de én már foglalt vagyok. A kávéval.",
+          "d": "Mert valami olyat csináltam, amit nem kellett volna. De megérte."
+        }
+      },
+      "q6": {
+        "question": "Megnyitod a telefonod, és 47 olvasatlan üzenet vár. Mit teszel?",
+        "answers": {
+          "a": "Válaszolok mindenkinek, mert rendet kell tenni ebben a káoszban.",
+          "b": "Megnézem az értesítéseket, aztán eltűnök még három napra.",
+          "c": "Elolvasom mindet, de fejben már válaszoltam.",
+          "d": "Küldök egy mém-et. Az mindenre válasz."
+        }
+      },
+      "q7": {
+        "question": "Ha egy napra korlátlan hatalmat kapnál, mit kezdenél vele?",
+        "answers": {
+          "a": "Mindenki köteles lenne időben megérkezni.",
+          "b": "Betiltanám a felesleges drámát. Kivéve az enyémet.",
+          "c": "Mindenki kapna egy kis extra kedvességet. Ingyen.",
+          "d": "Megváltoztatnám a szabályokat. Aztán meglátnánk, mi történik."
+        }
+      },
+      "q8": {
+        "question": "Az univerzum küld neked egy egyértelmű jelet. Mi a reakciód?",
+        "answers": {
+          "a": "Köszönöm, de kérhetnék egy részletesebb használati útmutatót?",
+          "b": "Ezt most komolyan gondolja? Mert nekem lenne pár kérdésem.",
+          "c": "Éreztem én! Mindig is tudtam, hogy valami készül.",
+          "d": "Majd akkor hiszem el, ha írásban is megkapom."
+        }
+      }
   }
+
+
+
 }
+

@@ -7,3 +7,12 @@ export type PastryType =
   | "makos_retes"
   | "sajtos_stangli"
   | "lekvaros_bukta";
+
+export interface Pastry {
+  id: PastryType;
+  name: string;
+  personality: string;
+  description: string;
+  traits: string[];
+  image: string;
+}
