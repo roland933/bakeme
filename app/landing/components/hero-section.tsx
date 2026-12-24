@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { ArrowRight, Sparkles } from "lucide-react";
 import { useTranslations } from "next-intl";
+import QuizButton from "../../../components/shared/quiz-button"
 
 export default function HeroSection() {
 
@@ -19,18 +20,18 @@ export default function HeroSection() {
         {t("title")}
       </h1>
 
-        <p className="mt-7 max-w-md text-lg leading-relaxed text-[#947A65]">
+        <p className="mt-7 max-w-md text-lg leading-relaxed text-[#947A65] mb-8">
             {t("description")}
         
         </p>
 
-        <Link
-          href="/quiz"
-          className="group mt-9 inline-flex items-center gap-3 rounded-full bg-[#E5A94F] px-8 py-4 font-bold text-[#56351F] shadow-lg shadow-amber-900/10 transition hover:-translate-y-1 hover:bg-[#D99A3D]"
-        >
-         {t("start")}
-          <ArrowRight className="size-5 transition-transform group-hover:translate-x-1" />
-        </Link>
+       <QuizButton
+        type="Link"
+        label={t("start")}
+        icon={ArrowRight}
+        href="/quiz"
+        className="bg-[#D78E55] text-white hover:bg-[#C77B43] text-xl"
+      />
 
         <p className="mt-4 text-sm text-[#A58C77]">
         <p>{t("duration")}</p>
@@ -40,18 +41,8 @@ export default function HeroSection() {
       <div className="relative flex items-center justify-center">
         <div className="absolute h-72 w-72 rounded-full bg-[#F0D8B9] blur-3xl sm:h-96 sm:w-96" />
 
-        <div className="relative flex aspect-square w-full max-w-[420px] items-center justify-center rounded-[3rem] border border-[#E9D7C2] bg-[#F3E6D5] shadow-xl shadow-amber-900/5">
-          <div className="flex flex-col items-center gap-4 text-[#A78B72]">
-            <div className="flex size-40 items-center justify-center rounded-full border-2 border-dashed border-[#C7AA8C] sm:size-52">
-              <Sparkles className="size-16 opacity-50" />
-            </div>
-            <span className="text-xs font-bold tracking-widest">
-              PASTRY CHARACTER
-            </span>
-            <span className="text-sm opacity-70">
-              Illustration placeholder
-            </span>
-          </div>
+        <div className="relative flex aspect-square w-full max-w-[500px] max-h-[350px]">
+            <img src="/bakeme.png" className="rounded-[3rem] w-full shadow-xl shadow-amber-900/5 border border-[#E9D7C2]"/>
 
           <div className="absolute -right-3 top-12 rounded-2xl bg-white px-4 py-3 text-sm font-bold text-[#68432F] shadow-md sm:-right-6">
             Sweet?
