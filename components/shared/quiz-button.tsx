@@ -1,7 +1,9 @@
+
 import Link from "next/link";
 import type { LucideIcon } from "lucide-react";
 
 export type QuizButtonType = "Link" | "Button";
+export type QuizButtonVariant = "default" | "raspberry";
 
 export interface QuizButtonProps {
   type: QuizButtonType;
@@ -10,6 +12,7 @@ export interface QuizButtonProps {
   href?: string;
   onClick?: () => void;
   disabled?: boolean;
+  variant?: QuizButtonVariant;
   className?: string;
 }
 
@@ -20,17 +23,34 @@ const QuizButton = ({
   href,
   onClick,
   disabled = false,
+  variant = "default",
   className = "",
 }: QuizButtonProps) => {
   const baseStyles =
-    "inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3 text-sm font-semibold transition-colors";
+    "hover:cursor-pointer relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-xl px-6 py-3 text-md font-semibold transition-all duration-200 active:scale-[0.98]";
 
-  const styles = `${baseStyles} ${className}`;
+  const variants: Record<QuizButtonVariant, string> = {
+    default:
+      "border border-[#E8C9A8] bg-gradient-to-b from-[#FFFCF6] to-[#F8E8D4] text-[#80543A] shadow-[0_3px_0_#D9B58F,0_5px_10px_rgba(105,65,35,0.10)] hover:brightness--[0.98]",
+
+    raspberry:
+      "border border-[#D94F69] bg-gradient-to-b from-[#FF8C9B] via-[#F46B82] to-[#E94D6C] text-white shadow-[0_3px_0_#B83C57,0_5px_12px_rgba(190,65,85,0.20)] hover:brightness-105",
+  };
+
+  const styles = `${baseStyles} ${variants[variant]} ${className}`;
 
   const content = (
     <>
-      <span>{label}</span>
-      {Icon && <Icon size={18} />}
+      {variant === "raspberry" && (
+        <>
+          <span className="pointer-events-none absolute inset-x-2 top-[2px] h-[3px] rounded-full bg-white/40" />
+          <span className="pointer-events-none absolute left-[15%] top-1.5 h-1 w-2 rotate-45 rounded-full bg-[#FFD66B]" />
+          <span className="pointer-events-none absolute right-[18%] top-2 h-1 w-2 -rotate-45 rounded-full bg-[#F9C2D5]" />
+        </>
+      )}
+
+      <span className="relative z-10">{label}</span>
+      {Icon && <Icon size={18} className="relative z-10" />}
     </>
   );
 
@@ -38,7 +58,11 @@ const QuizButton = ({
     if (!href) return null;
 
     return (
-      <Link href={href} className={styles}>
+      <Link
+        href={href}
+        className={`${styles} ${disabled ? "pointer-events-none opacity-40" : ""}`}
+        aria-disabled={disabled}
+      >
         {content}
       </Link>
     );
