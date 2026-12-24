@@ -9,16 +9,19 @@ export const useFeatures = () => {
   const features: Feature[] = [
     {
       icon: Smile,
+      imageSrc:"/icons/fun.png",
       title: t("questions"),
       description: t("questionsDescription"),
     },
     {
       icon: Sparkles,
+      imageSrc:"/icons/spark.png",
       title: t("result"),
       description: t("resultDescription"),
     },
     {
       icon: IdCard,
+      imageSrc:"/icons/id-card.png",
       title: t("certificate"),
       description: t("certificateDescription"),
     },

@@ -10,16 +10,12 @@ export default function LandingHeader() {
   return (
     <header className="flex items-center justify-between py-4">
       <Link href="/" className="flex items-center gap-2">
-        <Croissant className="size-7 text-amber-700" />
-
-        <span className="font-display text-2xl font-bold tracking-tight text-[#68432F]">
-          BakeMe<span className="text-amber-500">.</span>
-        </span>
+    
+          <img src="/logo.png"  className="w-40" />
       </Link>
 
       <div className="flex items-center gap-4">
         
-
         <LanguageSwitcher />
       </div>
     </header>

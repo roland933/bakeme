@@ -12,7 +12,7 @@ export default function HeroSection() {
   <section className="grid items-center gap-8 py-8 md:min-h-[490px] md:grid-cols-2 md:gap-12 md:py-8">
       <div className="flex flex-col items-center text-center md:items-start md:text-left">
         <div className="mb-6 flex items-center gap-2 rounded-full border border-amber-200 bg-amber-50 px-4 py-2 text-xs font-bold tracking-widest text-amber-800">
-          <Sparkles className="size-4" />
+         
            {t("badge")}
         </div>
 
@@ -44,8 +44,11 @@ export default function HeroSection() {
         <div className="relative flex aspect-square w-full max-w-[500px] max-h-[350px]">
             <img src="/bakeme.png" className="rounded-[3rem] w-full shadow-xl shadow-amber-900/5 border border-[#E9D7C2]"/>
 
-          <div className="absolute -right-3 top-12 rounded-2xl bg-white px-4 py-3 text-sm font-bold text-[#68432F] shadow-md sm:-right-6">
-            Sweet?
+          <div className="absolute -right-3 top-12 rounded-2xl bg-white px-3 py-2 text-sm font-bold text-[#68432F] shadow-md sm:-right-6">
+            <div className="flex gap-1 justify-center items-center">
+              <img src="/icons/heart.png" className="w-5 object-contain"/> 
+              <span>Sweet?</span>
+            </div>
           </div>
 
           <div className="absolute -bottom-4 left-4 rounded-2xl bg-white px-4 py-3 text-sm font-bold text-[#68432F] shadow-md sm:left-8">
