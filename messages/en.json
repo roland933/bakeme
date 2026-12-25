@@ -1,3 +1,4 @@
+
 {
   "Landing": {
     "tagline": "A little personality quiz",
@@ -15,7 +16,6 @@
     "certificate": "Your pastry ID",
     "certificateDescription": "Create and share your very own pastry identity card."
   },
-
   "Quiz": {
     "q1": {
       "question": "You're about to leave home when you realize something isn't right. What happens?",
@@ -87,6 +87,93 @@
         "b": "Is this actually serious? Because I have a few questions.",
         "c": "I knew it! I've always felt something was coming.",
         "d": "I'll believe it when I get it in writing."
+      }
+    },
+    "result": {
+      "badge": "YOUR PASTRY PERSONALITY",
+      "title": "We found your pastry match!",
+      "restart": "Take the quiz again"
+    }
+  },
+  "Pastries": {
+    "croissant": {
+      "name": "Croissant",
+      "personality": "The Elegant One",
+      "description": "You're sophisticated, confident and independent. You appreciate quality and freedom, and you know exactly what you want. You can be a little unpredictable, but that's what makes you special.",
+      "traits": {
+        "independence": "Independence",
+        "refinement": "Refinement",
+        "spontaneity": "Spontaneity"
+      }
+    },
+    "kakaos_csiga": {
+      "name": "Chocolate Swirl",
+      "personality": "The Dramatic One",
+      "description": "You're passionate and full of personality. You never do anything halfway and experience everything with your whole heart. Sometimes you overthink things, but at least life is never boring with you around!",
+      "traits": {
+        "passion": "Passion",
+        "emotions": "Emotional depth",
+        "intensity": "Intensity"
+      }
+    },
+    "pogacsa": {
+      "name": "Savory Scone",
+      "personality": "The Social One",
+      "description": "You're friendly, approachable and reliable. You love people and shared experiences, and others know they can count on you. Wherever you go, you bring good vibes.",
+      "traits": {
+        "social": "Sociability",
+        "reliability": "Reliability",
+        "directness": "Approachability"
+      }
+    },
+    "turos_taska": {
+      "name": "Cottage Cheese Pastry",
+      "personality": "The Caring One",
+      "description": "You're empathetic and caring, with a natural ability to notice when someone needs a little attention. Honest connections matter to you, and you genuinely care about the people around you.",
+      "traits": {
+        "empathy": "Empathy",
+        "caring": "Caring",
+        "honesty": "Honesty"
+      }
+    },
+    "almas_retes": {
+      "name": "Apple Strudel",
+      "personality": "The Wise One",
+      "description": "You're calm, thoughtful and balanced. You like to consider things before making decisions, and you're often the person who helps others see a situation more clearly.",
+      "traits": {
+        "calmness": "Calmness",
+        "wisdom": "Wisdom",
+        "thoughtfulness": "Thoughtfulness"
+      }
+    },
+    "makos_retes": {
+      "name": "Poppy Seed Strudel",
+      "personality": "The Mysterious One",
+      "description": "You're independent and unique, with a personality that's not easy to figure out. You have your own world and way of thinking, and there's much more to you than meets the eye.",
+      "traits": {
+        "uniqueness": "Uniqueness",
+        "independence": "Independence",
+        "depth": "Depth"
+      }
+    },
+    "sajtos_stangli": {
+      "name": "Cheese Breadstick",
+      "personality": "The Bold One",
+      "description": "You're confident, brave and outspoken. You stand up for yourself, enjoy a challenge and don't spend much time worrying about what others think. You know who you are.",
+      "traits": {
+        "courage": "Courage",
+        "confidence": "Confidence",
+        "assertiveness": "Assertiveness"
+      }
+    },
+    "lekvaros_bukta": {
+      "name": "Jam-Filled Bun",
+      "personality": "The Sunshine One",
+      "description": "You're optimistic, playful and spontaneous. You always manage to find the bright side of things, enjoy life's little pleasures and bring a little happiness wherever you go.",
+      "traits": {
+        "optimism": "Optimism",
+        "playfulness": "Playfulness",
+        "spontaneity": "Spontaneity"
       }
     }
   }

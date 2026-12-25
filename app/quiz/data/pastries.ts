@@ -11,7 +11,7 @@ export const pastries: Pastry[] = [
       "croissant.traits.refinement",
       "croissant.traits.spontaneity",
     ],
-    image: "/images/pastries/croissant.png",
+    image: "/pastries/croissant.png",
   },
   {
     id: "kakaos_csiga",
@@ -23,7 +23,7 @@ export const pastries: Pastry[] = [
       "kakaos_csiga.traits.emotions",
       "kakaos_csiga.traits.intensity",
     ],
-    image: "/images/pastries/kakaos-csiga.png",
+    image: "/pastries/cinnamon-roll.png",
   },
   {
     id: "pogacsa",
@@ -35,7 +35,7 @@ export const pastries: Pastry[] = [
       "pogacsa.traits.reliability",
       "pogacsa.traits.directness",
     ],
-    image: "/images/pastries/pogacsa.png",
+    image: "/pastries/scone.png",
   },
   {
     id: "turos_taska",
@@ -47,7 +47,7 @@ export const pastries: Pastry[] = [
       "turos_taska.traits.caring",
       "turos_taska.traits.honesty",
     ],
-    image: "/images/pastries/turos-taska.png",
+    image: "/pastries/sweet_cheese_pastry.png",
   },
   {
     id: "almas_retes",
@@ -59,7 +59,7 @@ export const pastries: Pastry[] = [
       "almas_retes.traits.wisdom",
       "almas_retes.traits.thoughtfulness",
     ],
-    image: "/images/pastries/almas-retes.png",
+    image: "/pastries/apple_strudel.png",
   },
   {
     id: "makos_retes",
@@ -71,7 +71,7 @@ export const pastries: Pastry[] = [
       "makos_retes.traits.independence",
       "makos_retes.traits.depth",
     ],
-    image: "/images/pastries/makos-retes.png",
+    image: "/pastries/poppy_seed_strudel.png",
   },
   {
     id: "sajtos_stangli",
@@ -83,7 +83,7 @@ export const pastries: Pastry[] = [
       "sajtos_stangli.traits.confidence",
       "sajtos_stangli.traits.assertiveness",
     ],
-    image: "/images/pastries/sajtos-stangli.png",
+    image: "/pastries/cheese_stick.png",
   },
   {
     id: "lekvaros_bukta",
@@ -95,6 +95,6 @@ export const pastries: Pastry[] = [
       "lekvaros_bukta.traits.playfulness",
       "lekvaros_bukta.traits.spontaneity",
     ],
-    image: "/images/pastries/lekvaros-bukta.png",
+    image: "/pastries/jam_filled_sweet_roll.png",
   },
 ];

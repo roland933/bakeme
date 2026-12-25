@@ -1,3 +1,4 @@
+
 {
   "Landing": {
     "tagline": "Egy kis személyiségteszt",
@@ -15,83 +16,166 @@
     "certificate": "Péksüti igazolvány",
     "certificateDescription": "Készítsd el és oszd meg saját péksüti igazolványodat."
   },
-
-    "Quiz": {
-      "q1": {
-        "question": "Épp indulnál otthonról, amikor rájössz, hogy valami nincs rendben. Mi történik?",
-        "answers": {
-          "a": "Visszamegyek még egyszer ellenőrizni mindent. Aztán még egyszer. A biztonság kedvéért.",
-          "b": "Már elkéstem, úgyhogy mostantól ez a probléma a jövőbeli énemé.",
-          "c": "Megpróbálom megoldani, közben természetesen kommentálom az egész helyzetet.",
-          "d": "Rögtönzök. Az élet túl rövid ahhoz, hogy mindenre legyen tervem."
-        }
-      },
-      "q2": {
-        "question": "A barátod azt írja: „Van egy ötletem…” Mitől tartasz leginkább?",
-        "answers": {
-          "a": "Hogy az ötlet megint egy 14 órás program, amit én szervezzek meg.",
-          "b": "Hogy valami olyat akar, amiből érzelmi feldolgozás lesz.",
-          "c": "Hogy megint én leszek az egyetlen józan ember a társaságban.",
-          "d": "Hogy ez az ötlet valójában zseniális, és most megint nem fogok tudni nemet mondani."
-        }
-      },
-      "q3": {
-        "question": "Ha az életed egy reality show lenne, mi lenne a címe?",
-        "answers": {
-          "a": "„Nyugi, mindent kézben tartok” – nem tart semmit kézben.",
-          "b": "„Túl sok gondolat, túl kevés alvás.”",
-          "c": "„Mindenkit ismerek, de senki sem tudja, hol vagyok.”",
-          "d": "„Nem én kezdtem, de én fogom befejezni.”"
-        }
-      },
-      "q4": {
-        "question": "Valaki azt mondja: „Beszélnünk kell.” Mi történik a fejedben?",
-        "answers": {
-          "a": "Végigpörgetem az elmúlt 10 év összes hibáját.",
-          "b": "Rendben. De előbb szeretnék egy ügyvédet.",
-          "c": "Biztos valami apróság. Biztos. Persze.",
-          "d": "Végre! Már kezdtem unatkozni."
-        }
-      },
-      "q5": {
-        "question": "Egy pékség kirakatában állsz, és mindenki téged néz. Miért?",
-        "answers": {
-          "a": "Mert tökéletesen nézek ki, és ezt a kirakat is tudja.",
-          "b": "Mert valaki megint félreértette a személyiségemet.",
-          "c": "Mert mindenki engem akar, de én már foglalt vagyok. A kávéval.",
-          "d": "Mert valami olyat csináltam, amit nem kellett volna. De megérte."
-        }
-      },
-      "q6": {
-        "question": "Megnyitod a telefonod, és 47 olvasatlan üzenet vár. Mit teszel?",
-        "answers": {
-          "a": "Válaszolok mindenkinek, mert rendet kell tenni ebben a káoszban.",
-          "b": "Megnézem az értesítéseket, aztán eltűnök még három napra.",
-          "c": "Elolvasom mindet, de fejben már válaszoltam.",
-          "d": "Küldök egy mém-et. Az mindenre válasz."
-        }
-      },
-      "q7": {
-        "question": "Ha egy napra korlátlan hatalmat kapnál, mit kezdenél vele?",
-        "answers": {
-          "a": "Mindenki köteles lenne időben megérkezni.",
-          "b": "Betiltanám a felesleges drámát. Kivéve az enyémet.",
-          "c": "Mindenki kapna egy kis extra kedvességet. Ingyen.",
-          "d": "Megváltoztatnám a szabályokat. Aztán meglátnánk, mi történik."
-        }
-      },
-      "q8": {
-        "question": "Az univerzum küld neked egy egyértelmű jelet. Mi a reakciód?",
-        "answers": {
-          "a": "Köszönöm, de kérhetnék egy részletesebb használati útmutatót?",
-          "b": "Ezt most komolyan gondolja? Mert nekem lenne pár kérdésem.",
-          "c": "Éreztem én! Mindig is tudtam, hogy valami készül.",
-          "d": "Majd akkor hiszem el, ha írásban is megkapom."
-        }
+  "Quiz": {
+    "q1": {
+      "question": "Épp indulnál otthonról, amikor rájössz, hogy valami nincs rendben. Mi történik?",
+      "answers": {
+        "a": "Visszamegyek még egyszer ellenőrizni mindent. Aztán még egyszer. A biztonság kedvéért.",
+        "b": "Már elkéstem, úgyhogy mostantól ez a probléma a jövőbeli énemé.",
+        "c": "Megpróbálom megoldani, közben természetesen kommentálom az egész helyzetet.",
+        "d": "Rögtönzök. Az élet túl rövid ahhoz, hogy mindenre legyen tervem."
       }
+    },
+    "q2": {
+      "question": "A barátod azt írja: „Van egy ötletem…” Mitől tartasz leginkább?",
+      "answers": {
+        "a": "Hogy az ötlet megint egy 14 órás program, amit én szervezzek meg.",
+        "b": "Hogy valami olyat akar, amiből érzelmi feldolgozás lesz.",
+        "c": "Hogy megint én leszek az egyetlen józan ember a társaságban.",
+        "d": "Hogy ez az ötlet valójában zseniális, és most megint nem fogok tudni nemet mondani."
+      }
+    },
+    "q3": {
+      "question": "Ha az életed egy reality show lenne, mi lenne a címe?",
+      "answers": {
+        "a": "„Nyugi, mindent kézben tartok” – nem tart semmit kézben.",
+        "b": "„Túl sok gondolat, túl kevés alvás.”",
+        "c": "„Mindenkit ismerek, de senki sem tudja, hol vagyok.”",
+        "d": "„Nem én kezdtem, de én fogom befejezni.”"
+      }
+    },
+    "q4": {
+      "question": "Valaki azt mondja: „Beszélnünk kell.” Mi történik a fejedben?",
+      "answers": {
+        "a": "Végigpörgetem az elmúlt 10 év összes hibáját.",
+        "b": "Rendben. De előbb szeretnék egy ügyvédet.",
+        "c": "Biztos valami apróság. Biztos. Persze.",
+        "d": "Végre! Már kezdtem unatkozni."
+      }
+    },
+    "q5": {
+      "question": "Egy pékség kirakatában állsz, és mindenki téged néz. Miért?",
+      "answers": {
+        "a": "Mert tökéletesen nézek ki, és ezt a kirakat is tudja.",
+        "b": "Mert valaki megint félreértette a személyiségemet.",
+        "c": "Mert mindenki engem akar, de én már foglalt vagyok. A kávéval.",
+        "d": "Mert valami olyat csináltam, amit nem kellett volna. De megérte."
+      }
+    },
+    "q6": {
+      "question": "Megnyitod a telefonod, és 47 olvasatlan üzenet vár. Mit teszel?",
+      "answers": {
+        "a": "Válaszolok mindenkinek, mert rendet kell tenni ebben a káoszban.",
+        "b": "Megnézem az értesítéseket, aztán eltűnök még három napra.",
+        "c": "Elolvasom mindet, de fejben már válaszoltam.",
+        "d": "Küldök egy mém-et. Az mindenre válasz."
+      }
+    },
+    "q7": {
+      "question": "Ha egy napra korlátlan hatalmat kapnál, mit kezdenél vele?",
+      "answers": {
+        "a": "Mindenki köteles lenne időben megérkezni.",
+        "b": "Betiltanám a felesleges drámát. Kivéve az enyémet.",
+        "c": "Mindenki kapna egy kis extra kedvességet. Ingyen.",
+        "d": "Megváltoztatnám a szabályokat. Aztán meglátnánk, mi történik."
+      }
+    },
+    "q8": {
+      "question": "Az univerzum küld neked egy egyértelmű jelet. Mi a reakciód?",
+      "answers": {
+        "a": "Köszönöm, de kérhetnék egy részletesebb használati útmutatót?",
+        "b": "Ezt most komolyan gondolja? Mert nekem lenne pár kérdésem.",
+        "c": "Éreztem én! Mindig is tudtam, hogy valami készül.",
+        "d": "Majd akkor hiszem el, ha írásban is megkapom."
+      }
+    },
+    "result": {
+      "badge": "A TE PÉKSÜTI SZEMÉLYISÉGED",
+      "title": "Megvan, melyik péksüti vagy!",
+      "restart": "Új kvíz kitöltése",
+      "download": "Igazolvány letöltése"
+    }
+  },
+  "Pastries": {
+    "croissant": {
+      "name": "Croissant",
+      "personality": "Az elegáns",
+      "description": "Kifinomult, magabiztos és független vagy. Szereted a minőséget, a szabadságot, és pontosan tudod, mit akarsz. Néha kiszámíthatatlan vagy, de ettől vagy igazán különleges.",
+      "traits": {
+        "independence": "Függetlenség",
+        "refinement": "Kifinomultság",
+        "spontaneity": "Spontaneitás"
+      }
+    },
+    "kakaos_csiga": {
+      "name": "Kakaós csiga",
+      "personality": "A drámai",
+      "description": "Szenvedélyes és temperamentumos vagy, semmit sem csinálsz félgőzzel. Mindent teljes szívvel élsz meg, és néha talán egy kicsit túl is gondolod a dolgokat. De legalább sosem vagy unalmas!",
+      "traits": {
+        "passion": "Szenvedély",
+        "emotions": "Érzelmesség",
+        "intensity": "Intenzitás"
+      }
+    },
+    "pogacsa": {
+      "name": "Pogácsa",
+      "personality": "A társasági",
+      "description": "Közvetlen, barátságos és megbízható vagy. Szereted az embereket, a közös élményeket, és mindig lehet rád számítani. Ahol megjelensz, ott általában jobb lesz a hangulat.",
+      "traits": {
+        "social": "Társaságkedvelő",
+        "reliability": "Megbízhatóság",
+        "directness": "Közvetlenség"
+      }
+    },
+    "turos_taska": {
+      "name": "Túrós táska",
+      "personality": "Az érzékeny lélek",
+      "description": "Empatikus és gondoskodó vagy, aki ösztönösen észreveszi, ha valakinek szüksége van egy kis figyelemre. Fontosak számodra az őszinte kapcsolatok, és gyakran mások jóllétét is a szíveden viseled.",
+      "traits": {
+        "empathy": "Empátia",
+        "caring": "Gondoskodás",
+        "honesty": "Őszinteség"
+      }
+    },
+    "almas_retes": {
+      "name": "Almás rétes",
+      "personality": "A bölcs",
+      "description": "Nyugodt, megfontolt és kiegyensúlyozott vagy. Szereted átgondolni a dolgokat, mielőtt döntesz, és gyakran te vagy az, aki másoknak is segít tisztábban látni a helyzetet.",
+      "traits": {
+        "calmness": "Nyugalom",
+        "wisdom": "Bölcsesség",
+        "thoughtfulness": "Megfontoltság"
+      }
+    },
+    "makos_retes": {
+      "name": "Mákos rétes",
+      "personality": "A titokzatos",
+      "description": "Önálló és különleges személyiség vagy, akit nem lehet egykönnyen kiismerni. Saját világod és gondolataid vannak, és sokkal több rejlik benned, mint amit elsőre megmutatsz.",
+      "traits": {
+        "uniqueness": "Egyediség",
+        "independence": "Önállóság",
+        "depth": "Mélység"
+      }
+    },
+    "sajtos_stangli": {
+      "name": "Sajtos stangli",
+      "personality": "A vagány",
+      "description": "Határozott, bátor és szókimondó vagy. Kiállsz magadért, szereted a kihívásokat, és nem igazán foglalkozol azzal, mások mit gondolnak rólad. Pontosan tudod, hol a helyed.",
+      "traits": {
+        "courage": "Bátorság",
+        "confidence": "Önbizalom",
+        "assertiveness": "Határozottság"
+      }
+    },
+    "lekvaros_bukta": {
+      "name": "Lekváros bukta",
+      "personality": "A napfényes",
+      "description": "Optimista, játékos és spontán vagy. Könnyen megtalálod a jót a dolgokban, szereted élvezni az élet apró örömeit, és általában mások napjába is csempészel egy kis vidámságot.",
+      "traits": {
+        "optimism": "Optimizmus",
+        "playfulness": "Játékosság",
+        "spontaneity": "Spontaneitás"
+      }
+    }
   }
-
-
-
 }
-

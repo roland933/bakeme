@@ -4,7 +4,7 @@ import QuizButton from "@/components/shared/quiz-button";
 import { useQuiz } from "../hooks/use-quiz";
 import { useQuizQuestions } from "../hooks/use-quiz-questions";
 import CookieBadge from "./cookie-badge";
-
+import QuizResult from "./quiz-result";
 const QuizContainer = () => {
   const {
     currentQuestionIndex,
@@ -16,7 +16,8 @@ const QuizContainer = () => {
     selectAnswer,
     nextQuestion,
     previousQuestion,
-    answers
+    answers,
+    restartQuiz
   } = useQuiz();
 
   const { questions } = useQuizQuestions();
@@ -25,14 +26,21 @@ const QuizContainer = () => {
 
   const progress = (currentQuestionIndex / totalQuestions) * 100;
 
-  if (isCompleted || !currentQuestion) {
-    return null;
-  }
+  if (isCompleted) {
+  return (
+    <QuizResult
+      answers={answers}
+      onRestart={restartQuiz}
+    />
+  );
+}
+
+if (!currentQuestion) return null;
 
   return (
     <main className="min-h-screen bg-[#FFF8EE] px-4 py-8">
       <div className="mx-auto flex w-full max-w-2xl flex-col gap-8">
-        {/* Header */}
+       
         <header className="flex items-center justify-center">
            <img src="/logo.png"  className="w-50"/>
         </header>
@@ -44,8 +52,7 @@ const QuizContainer = () => {
             {currentQuestionIndex} / {totalQuestions}
             </span>
 
-            
-
+      
             <span className="text-[#644e3f] font-bold">
               {Math.round(progress)} %
             </span>
