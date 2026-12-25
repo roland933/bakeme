@@ -3,7 +3,7 @@ import Link from "next/link";
 import type { LucideIcon } from "lucide-react";
 
 export type QuizButtonType = "Link" | "Button";
-export type QuizButtonVariant = "default" | "raspberry";
+export type QuizButtonVariant = "default" | "raspberry" | "caramel";
 
 export interface QuizButtonProps {
   type: QuizButtonType;
@@ -35,7 +35,10 @@ const QuizButton = ({
 
     raspberry:
       "border border-[#D94F69] bg-gradient-to-b from-[#FF8C9B] via-[#F46B82] to-[#E94D6C] text-white shadow-[0_3px_0_#B83C57,0_5px_12px_rgba(190,65,85,0.20)] hover:brightness-105",
-  };
+    caramel:
+  "border border-[#C58A43] bg-gradient-to-b from-[#F9D18B] via-[#EBAE55] to-[#D58A35] text-[#704326] shadow-[0_3px_0_#A96832,0_5px_12px_rgba(140,85,35,0.20)] hover:brightness-105",
+  
+    };
 
   const styles = `${baseStyles} ${variants[variant]} ${className}`;
 

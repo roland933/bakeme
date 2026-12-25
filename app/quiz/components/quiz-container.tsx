@@ -133,7 +133,7 @@ const QuizContainer = () => {
 
 
           <QuizButton onClick={nextQuestion}
-            variant="raspberry"
+            variant="caramel"
             disabled={!canGoNext}
             label={t("navigation.next")}
             type="Button" />
