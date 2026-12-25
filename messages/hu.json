@@ -16,6 +16,19 @@
     "certificate": "Péksüti igazolvány",
     "certificateDescription": "Készítsd el és oszd meg saját péksüti igazolványodat."
   },
+  "Certificate": {
+    "title": "Tedd személyessé!",
+    "description": "Milyen nevet írhatunk az igazolványodra?",
+    "nameLabel": "Név (nem kötelező)",
+    "namePlaceholder": "Pl. Roland",
+    "optional": "Név nélkül is elkészítheted az igazolványodat.",
+    "download": "Igazolvány letöltése",
+    "downloading": "Letöltés folyamatban...",
+    "close": "Bezárás",
+    "certificateTitle": "OFFICIAL PASTRY ID",
+    "subtitle": "DISCOVER YOUR PASTRY PERSONALITY",
+    "footer": "Made with love by BakeMe"
+},
   "Quiz": {
     "q1": {
       "question": "Épp indulnál otthonról, amikor rájössz, hogy valami nincs rendben. Mi történik?",

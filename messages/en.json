@@ -16,6 +16,19 @@
     "certificate": "Your pastry ID",
     "certificateDescription": "Create and share your very own pastry identity card."
   },
+  "Certificate": {
+    "title": "Make it personal!",
+    "description": "What name should we put on your certificate?",
+    "nameLabel": "Name (optional)",
+    "namePlaceholder": "e.g. Alex",
+    "optional": "You can also create your certificate without a name.",
+    "download": "Download certificate",
+    "downloading": "Preparing download...",
+    "close": "Close",
+    "certificateTitle": "OFFICIAL PASTRY ID",
+    "subtitle": "DISCOVER YOUR PASTRY PERSONALITY",
+    "footer": "Made with love by BakeMe"
+},
   "Quiz": {
     "q1": {
       "question": "You're about to leave home when you realize something isn't right. What happens?",

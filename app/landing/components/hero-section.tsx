@@ -30,7 +30,7 @@ export default function HeroSection() {
         label={t("start")}
         icon={ArrowRight}
         href="/quiz"
-        className="bg-[#D78E55] text-white hover:bg-[#C77B43] text-xl"
+        
       />
 
         <p className="mt-4 text-sm text-[#A58C77]">

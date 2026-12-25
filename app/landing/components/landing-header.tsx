@@ -14,7 +14,7 @@ export default function LandingHeader() {
           <img src="/logo.png"  className="w-40" />
       </Link>
 
-      <div className="flex items-center gap-4">
+      <div className="flex items-center gap-4 mr-22">
         
         <LanguageSwitcher />
       </div>

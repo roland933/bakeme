@@ -7,6 +7,8 @@ import { RotateCcw, Download } from "lucide-react";
 import type { QuizAnswer } from "../types/quiz";
 import { useQuizResult } from "../hooks/use-quiz-result";
 import QuizButton from "@/components/shared/quiz-button";
+import { useState } from "react";
+import CertificateDialog from "./certificate-dialog";
 
 interface QuizResultProps {
   answers: QuizAnswer[];
@@ -16,7 +18,7 @@ interface QuizResultProps {
 const QuizResult = ({ answers, onRestart }: QuizResultProps) => {
   const t = useTranslations("Quiz");
   const { winningPastries } = useQuizResult(answers);
-
+  const [isCertificateOpen, setIsCertificateOpen] = useState(false);
   return (
     <main className="min-h-screen bg-[#FFF8EE] px-4 py-10">
       <div className="mx-auto flex w-full max-w-2xl flex-col items-center gap-8">
@@ -87,14 +89,24 @@ const QuizResult = ({ answers, onRestart }: QuizResultProps) => {
             type="Button"
             label={t("result.download")}
             icon={Download}
+            onClick={() => setIsCertificateOpen(true)}
             variant="raspberry"
 
           />
 
         </div>
 
+        {winningPastries[0] && (
+  <CertificateDialog
+    pastry={winningPastries[0]}
+    open={isCertificateOpen}
+    onClose={() => setIsCertificateOpen(false)}
+  />
+)}
+
       </div>
     </main>
+
   );
 };
 
