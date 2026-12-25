@@ -5,6 +5,8 @@ import { useQuiz } from "../hooks/use-quiz";
 import { useQuizQuestions } from "../hooks/use-quiz-questions";
 import CookieBadge from "./cookie-badge";
 import QuizResult from "./quiz-result";
+import { useTranslations } from "next-intl";
+
 const QuizContainer = () => {
   const {
     currentQuestionIndex,
@@ -26,6 +28,8 @@ const QuizContainer = () => {
 
   const progress = (currentQuestionIndex / totalQuestions) * 100;
 
+  const t = useTranslations("Quiz");
+
   if (isCompleted) {
   return (
     <QuizResult
@@ -38,8 +42,8 @@ const QuizContainer = () => {
 if (!currentQuestion) return null;
 
   return (
-    <main className="min-h-screen bg-[#FFF8EE] px-4 py-8">
-      <div className="mx-auto flex w-full max-w-2xl flex-col gap-8">
+    <main className="min-h-screen bg-[#FFF8EE] px-4 py-6">
+      <div className="mx-auto flex w-full max-w-2xl flex-col gap-5">
        
         <header className="flex items-center justify-center">
            <img src="/logo.png"  className="w-50"/>
@@ -78,9 +82,10 @@ if (!currentQuestion) return null;
         </div>
 
        
-        <section className="rounded-3xl bg-white p-6 shadow-sm sm:p-8">
+        <section className="rounded-3xl  border border-[#E8C9A8] bg-gradient-to-b from-[#FFFCF6] to-[#F8E8D4] p-6 shadow-sm sm:p-6">
+          <img src="/question.png" className="object-contain w-20"/>
           <span className="mb-4 inline-block rounded-full bg-[#FFF0E1] px-3 py-1 text-xs font-bold uppercase tracking-wide text-[#B8753F]">
-            Question {currentQuestionIndex + 1}
+            {t("headline.question")} {currentQuestionIndex + 1}
           </span>
 
           <h2 className="font-display text-2xl font-semibold leading-snug text-[#573B2C] sm:text-3xl">
@@ -99,7 +104,7 @@ if (!currentQuestion) return null;
                   className={`hover:cursor-pointer flex w-full items-center gap-4 rounded-xl border p-4 text-left transition-all ${
                     isSelected
                       ? "border-[#D78E55] bg-[#FFF0E1]"
-                      : "border-[#EADCCB] bg-white hover:border-[#D78E55] hover:bg-[#FFFAF5]"
+                      : "border-[#EADCCB] bg-[#FFFCF6] hover:border-[#D78E55] hover:bg-[#FFFAF5]"
                   }`}
                 >
 
@@ -119,11 +124,11 @@ if (!currentQuestion) return null;
         </section>
 
        
-        <div className="flex items-center justify-between">
+        <div className="flex items-center justify-center gap-2">
            <QuizButton
                       onClick={previousQuestion} 
                       disabled={!canGoBack} 
-                      label="Back" 
+                      label={t("navigation.back")}
                       type="Button" />
          
 
@@ -131,7 +136,7 @@ if (!currentQuestion) return null;
           <QuizButton onClick={nextQuestion} 
                       variant="raspberry" 
                       disabled={!canGoNext} 
-                      label="Next" 
+                      label={t("navigation.next")}
                       type="Button" />
 
         

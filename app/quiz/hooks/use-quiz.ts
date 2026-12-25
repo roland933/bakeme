@@ -3,7 +3,7 @@
 import { useState } from "react";
 
 import { questions } from "../data/questions";
-import type { QuizAnswer, QuizState } from "../types/quiz";
+import type {  QuizState } from "../types/quiz";
 
 const INITIAL_STATE: QuizState = {
   currentQuestionIndex: 0,

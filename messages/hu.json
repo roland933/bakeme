@@ -94,6 +94,13 @@
       "title": "Megvan, melyik péksüti vagy!",
       "restart": "Új kvíz kitöltése",
       "download": "Igazolvány letöltése"
+    },
+    "headline":{
+      "question": "Kérdés"
+    },
+    "navigation":{
+      "back":"Vissza",
+      "next":"Következő"
     }
   },
   "Pastries": {
