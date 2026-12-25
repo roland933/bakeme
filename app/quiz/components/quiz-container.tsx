@@ -50,58 +50,36 @@ const QuizContainer = () => {
         </header>
 
 
-        <div className="flex flex-col gap-1">
-          <div className="flex items-center justify-between">
-           
-            <span
-                 className="
-                font-extrabold
-                text-[#E8AD65]
-                [-webkit-text-stroke:0.2px_#57301F]
-                [paint-order:stroke_fill]
-                drop-shadow-[0_1px_1px_rgba(87,48,31,0.1)]
-              "
-                        >
-                          {currentQuestionIndex} / {totalQuestions}
-                        </span>
 
-                        {/* Progress százalék */}
-                        <span
-                          className="
-                font-extrabold
-                bg-gradient-to-b
-                from-[#FF9A9D]
-                via-[#F05D79]
-                to-[#D9365D]
-                bg-clip-text
-                text-transparent
-                text-lg
-                
-                drop-shadow-[0_1px_1px_rgba(150,45,65,0.2)]
-              "
-                        >
-                          {Math.round(progress)} %
-                        </span>
-                      </div>
-
-          <div className="h-4 overflow-hidden rounded-full border border-[#E8C9A8] bg-[#FFF8EE] p-[2px] shadow-[inset_0_1px_3px_rgba(105,65,35,0.12)]">
+      <div className="mx-auto flex w-full max-w-[94%] items-center gap-3">
+      
+        <div className="relative flex-1">
+        
+          <div className="relative h-4 overflow-hidden rounded-full border border-[#D8A66F] bg-[#FFF8EE] p-[2px] shadow-[inset_0_1px_3px_rgba(105,65,35,0.12)]">
             <div
-              className="relative h-full overflow-hidden rounded-full bg-gradient-to-r from-[#F58B83] via-[#F46B79] to-[#E84D68] shadow-[0_1px_3px_rgba(180,65,65,0.25)] transition-all duration-500 ease-out"
+              className="h-full rounded-full bg-gradient-to-r from-[#F9C46B] via-[#F5A623] to-[#E88725] transition-all duration-500 ease-out"
               style={{ width: `${progress}%` }}
-            >
-              {/* Fényes felső réteg */}
-              <div className="absolute inset-x-1 top-[2px] h-[3px] rounded-full bg-white/40" />
-
-              {/* Cukorkaszórás */}
-              <div className="absolute inset-0">
-                <span className="absolute left-[12%] top-1/2 h-[5px] w-[3px] -translate-y-1/2 rotate-45 rounded-full bg-[#FFD66B]" />
-                <span className="absolute left-[38%] top-1/2 h-[5px] w-[3px] -translate-y-1/2 -rotate-45 rounded-full bg-[#F9B8D0]" />
-                <span className="absolute left-[65%] top-1/2 h-[5px] w-[3px] -translate-y-1/2 rotate-45 rounded-full bg-[#A8C9E8]" />
-                <span className="absolute left-[85%] top-1/2 h-[5px] w-[3px] -translate-y-1/2 -rotate-45 rounded-full bg-[#FFD66B]" />
-              </div>
-            </div>
+            />
           </div>
+
+        
+          <img
+            src="/progress.png"
+            alt=""
+            className="absolute top-1/2 z-20 h-12 w-12 object-contain transition-all duration-500 ease-out"
+            style={{
+              left: `${progress}%`,
+              transform: "translate(-50%, -50%)",
+            }}
+          />
         </div>
+
+       
+        <span className="shrink-0  bg-gradient-to-b from-[#F5C477] via-[#D99545] to-[#A96832] bg-clip-text text-lg font-extrabold text-transparent">
+          {Math.round(progress)} %
+        </span>
+      </div>
+
 
 
         <section className="rounded-3xl  border border-[#E8C9A8] bg-gradient-to-b from-[#FFFCF6] to-[#F8E8D4] p-6 shadow-sm sm:p-6">
