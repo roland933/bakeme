@@ -6,8 +6,12 @@ import { useQuizQuestions } from "../hooks/use-quiz-questions";
 import CookieBadge from "./cookie-badge";
 import QuizResult from "./quiz-result";
 import { useTranslations } from "next-intl";
+import { useAudio } from "@/components/providers/audio-provider";
 
 const QuizContainer = () => {
+
+  const t = useTranslations("Quiz");
+
   const {
     currentQuestionIndex,
     selectedAnswer,
@@ -31,11 +35,15 @@ const QuizContainer = () => {
     ? 100
     : (currentQuestionIndex / totalQuestions) * 100;
 
-  const t = useTranslations("Quiz");
+ 
+
+
 
   if (isCompleted) {
     return <QuizResult answers={answers} onRestart={restartQuiz} />;
   }
+
+
 
   if (!currentQuestion) return null;
 

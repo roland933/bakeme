@@ -71,7 +71,7 @@ src/
 ### Repository klónozása
 
 ```bash
-git clone <repository-url>
+git clone 
 cd bakeme
 ```
 

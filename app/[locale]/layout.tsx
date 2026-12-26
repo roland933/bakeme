@@ -4,7 +4,7 @@ import { NextIntlClientProvider } from "next-intl";
 import { getMessages } from "next-intl/server";
 
 import { routing, type Locale } from "@/i18n/routing";
-
+import { AudioProvider } from "@/components/providers/audio-provider";
 import "../globals.css";
 
 const fredoka = Fredoka({
@@ -54,7 +54,10 @@ export default async function RootLayout({
         className={`${fredoka.variable} ${nunito.variable} antialiased`}
       >
         <NextIntlClientProvider messages={messages}>
-          {children}
+          <AudioProvider>
+                  {children}
+          </AudioProvider>
+    
         </NextIntlClientProvider>
       </body>
     </html>
