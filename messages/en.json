@@ -6,7 +6,9 @@
     "title": "What's your pastry personality?",
     "description": "Are you sweet, flaky, a little dramatic or simply irresistible? Take our fun little quiz and discover which pastry matches your personality!",
     "start": "Let's get started",
-    "duration": "8 questions · 2 minutes · 1 pastry personality"
+    "duration": "8 questions · 2 minutes · 1 pastry personality",
+     "sweet": "Sweet",
+     "motto": "Let's find out"
   },
   "Features": {
     "questions": "Fun questions",

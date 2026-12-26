@@ -6,7 +6,9 @@
     "title": "Milyen péksüti lennél?",
     "description": "Édes, leveles, kicsit drámai vagy egyszerűen ellenállhatatlan? Töltsd ki a vidám kvízünket, és fedezd fel, melyik péksüti illik hozzád!",
     "start": "Kezdjük!",
-    "duration": "8 kérdés · 2 perc · 1 péksüti személyiség"
+    "duration": "8 kérdés · 2 perc · 1 péksüti személyiség",
+    "sweet": "Édes",
+    "motto": "Derítsük ki"
   },
   "Features": {
     "questions": "Vidám kérdések",

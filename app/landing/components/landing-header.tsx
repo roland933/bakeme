@@ -1,11 +1,9 @@
 import Link from "next/link";
-import { Croissant } from "lucide-react";
-import { useTranslations } from "next-intl";
 
 import LanguageSwitcher from "./language-switcher";
 
 export default function LandingHeader() {
-  const t = useTranslations("Landing");
+
 
   return (
     <header className="flex items-center justify-between py-4">

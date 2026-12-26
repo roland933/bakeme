@@ -1,6 +1,4 @@
-
-import Link from "next/link";
-import { ArrowRight, Sparkles } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { useTranslations } from "next-intl";
 import QuizButton from "../../../components/shared/quiz-button"
 
@@ -47,12 +45,12 @@ export default function HeroSection() {
           <div className="absolute -right-3 top-12 rounded-2xl bg-white px-3 py-2 text-sm font-bold text-[#68432F] shadow-md sm:-right-6">
             <div className="flex gap-1 justify-center items-center">
               <img src="/icons/heart.png" className="w-5 object-contain"/> 
-              <span>Sweet?</span>
+              <span>{t("sweet")}?</span>
             </div>
           </div>
 
           <div className="absolute -bottom-4 left-4 rounded-2xl bg-white px-4 py-3 text-sm font-bold text-[#68432F] shadow-md sm:left-8">
-            Let's find out!
+           {t("motto")} ! 
           </div>
         </div>
       </div>

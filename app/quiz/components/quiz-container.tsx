@@ -20,7 +20,7 @@ const QuizContainer = () => {
     previousQuestion,
     answers,
     restartQuiz,
-    isFinishing
+    isFinishing,
   } = useQuiz();
 
   const { questions } = useQuizQuestions();
@@ -28,18 +28,13 @@ const QuizContainer = () => {
   const currentQuestion = questions[currentQuestionIndex];
 
   const progress = isFinishing
-  ? 100
-  : (currentQuestionIndex / totalQuestions) * 100;
+    ? 100
+    : (currentQuestionIndex / totalQuestions) * 100;
 
   const t = useTranslations("Quiz");
 
   if (isCompleted) {
-    return (
-      <QuizResult
-        answers={answers}
-        onRestart={restartQuiz}
-      />
-    );
+    return <QuizResult answers={answers} onRestart={restartQuiz} />;
   }
 
   if (!currentQuestion) return null;
@@ -47,43 +42,37 @@ const QuizContainer = () => {
   return (
     <main className="min-h-screen bg-[#FFF8EE] px-4 py-6">
       <div className="mx-auto flex w-full max-w-2xl flex-col gap-5">
-
         <header className="flex items-center justify-center">
           <img src="/logo.png" className="w-50" />
         </header>
 
+        <div className="mx-auto flex w-full max-w-[94%] items-center gap-3">
+          <div className="relative mr-6 flex-1">
+            {/* Progress track */}
+            <div className="relative h-4 overflow-hidden rounded-full border border-[#D8A66F] bg-[#FFF8EE] p-[2px] shadow-[inset_0_1px_3px_rgba(105,65,35,0.12)]">
+              <div
+                className="h-full rounded-full bg-gradient-to-r from-[#F9C46B] via-[#F5A623] to-[#E88725] transition-all duration-[2200ms] ease-out "
+                style={{ width: `${progress}%` }}
+              />
+            </div>
 
+            <img
+              src="/progress.png"
+              alt=""
+              className={`absolute top-1/2 z-20 h-12 w-12 object-contain transition-all duration-[2200ms] ease-out ${
+                isFinishing ? "snail-pulse" : ""
+              }`}
+              style={{
+                left: `${progress}%`,
+                transform: "translate(-50%, -50%)",
+              }}
+            />
+          </div>
 
-<div className="mx-auto flex w-full max-w-[94%] items-center gap-3">
-  <div className="relative mr-6 flex-1">
-    {/* Progress track */}
-    <div className="relative h-4 overflow-hidden rounded-full border border-[#D8A66F] bg-[#FFF8EE] p-[2px] shadow-[inset_0_1px_3px_rgba(105,65,35,0.12)]">
-      <div
-        className="h-full rounded-full bg-gradient-to-r from-[#F9C46B] via-[#F5A623] to-[#E88725] transition-all duration-[2200ms] ease-out "
-        style={{ width: `${progress}%` }}
-      />
-    </div>
-
-   
-<img
-  src="/progress.png"
-  alt=""
-  className={`absolute top-1/2 z-20 h-12 w-12 object-contain transition-all duration-[2200ms] ease-out ${
-    isFinishing ? "snail-pulse" : ""
-  }`}
-  style={{
-    left: `${progress}%`,
-    transform: "translate(-50%, -50%)",
-  }}
-/>
-  </div>
-
-  <span className="shrink-0 bg-gradient-to-b from-[#F5C477] via-[#D99545] to-[#A96832] bg-clip-text text-lg font-extrabold text-transparent">
-    {Math.round(progress)} %
-  </span>
-</div>
-
-
+          <span className="shrink-0 bg-gradient-to-b from-[#F5C477] via-[#D99545] to-[#A96832] bg-clip-text text-lg font-extrabold text-transparent">
+            {Math.round(progress)} %
+          </span>
+        </div>
 
         <section className="rounded-3xl  border border-[#E8C9A8] bg-gradient-to-b from-[#FFFCF6] to-[#F8E8D4] p-6 shadow-sm sm:p-6">
           <img src="/question.png" className="object-contain w-20" />
@@ -104,17 +93,13 @@ const QuizContainer = () => {
                   key={answer.id}
                   type="button"
                   onClick={() => selectAnswer(answer.id)}
-                  className={`hover:cursor-pointer flex w-full items-center gap-4 rounded-xl border p-4 text-left transition-all ${isSelected
+                  className={`hover:cursor-pointer flex w-full items-center gap-4 rounded-xl border p-4 text-left transition-all ${
+                    isSelected
                       ? "border-[#D78E55] bg-[#FFF0E1]"
                       : "border-[#EADCCB] bg-[#FFFCF6] hover:border-[#D78E55] hover:bg-[#FFFAF5]"
-                    }`}
+                  }`}
                 >
-
-                  <CookieBadge >
-
-                    {String.fromCharCode(65 + index)}
-                  </CookieBadge>
-
+                  <CookieBadge>{String.fromCharCode(65 + index)}</CookieBadge>
 
                   <span className="text-sm leading-relaxed text-[#573B2C] sm:text-base">
                     {answer.text}
@@ -125,23 +110,21 @@ const QuizContainer = () => {
           </div>
         </section>
 
-
         <div className="flex items-center justify-center gap-2">
           <QuizButton
             onClick={previousQuestion}
             disabled={!canGoBack}
             label={t("navigation.back")}
-            type="Button" />
+            type="Button"
+          />
 
-
-
-          <QuizButton onClick={nextQuestion}
+          <QuizButton
+            onClick={nextQuestion}
             variant="caramel"
             disabled={!canGoNext}
             label={t("navigation.next")}
-            type="Button" />
-
-
+            type="Button"
+          />
         </div>
       </div>
     </main>
