@@ -1,4 +1,4 @@
-const QuizProgress = () => {
+const QuizProgress = ({number}) => {
 
 
 

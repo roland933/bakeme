@@ -19,14 +19,17 @@ const QuizContainer = () => {
     nextQuestion,
     previousQuestion,
     answers,
-    restartQuiz
+    restartQuiz,
+    isFinishing
   } = useQuiz();
 
   const { questions } = useQuizQuestions();
 
   const currentQuestion = questions[currentQuestionIndex];
 
-  const progress = (currentQuestionIndex / totalQuestions) * 100;
+  const progress = isFinishing
+  ? 100
+  : (currentQuestionIndex / totalQuestions) * 100;
 
   const t = useTranslations("Quiz");
 
@@ -51,34 +54,34 @@ const QuizContainer = () => {
 
 
 
-      <div className="mx-auto flex w-full max-w-[94%] items-center gap-3">
-      
-        <div className="relative flex-1">
-        
-          <div className="relative h-4 overflow-hidden rounded-full border border-[#D8A66F] bg-[#FFF8EE] p-[2px] shadow-[inset_0_1px_3px_rgba(105,65,35,0.12)]">
-            <div
-              className="h-full rounded-full bg-gradient-to-r from-[#F9C46B] via-[#F5A623] to-[#E88725] transition-all duration-500 ease-out"
-              style={{ width: `${progress}%` }}
-            />
-          </div>
+<div className="mx-auto flex w-full max-w-[94%] items-center gap-3">
+  <div className="relative mr-6 flex-1">
+    {/* Progress track */}
+    <div className="relative h-4 overflow-hidden rounded-full border border-[#D8A66F] bg-[#FFF8EE] p-[2px] shadow-[inset_0_1px_3px_rgba(105,65,35,0.12)]">
+      <div
+        className="h-full rounded-full bg-gradient-to-r from-[#F9C46B] via-[#F5A623] to-[#E88725] transition-all duration-[2200ms] ease-out "
+        style={{ width: `${progress}%` }}
+      />
+    </div>
 
-        
-          <img
-            src="/progress.png"
-            alt=""
-            className="absolute top-1/2 z-20 h-12 w-12 object-contain transition-all duration-500 ease-out"
-            style={{
-              left: `${progress}%`,
-              transform: "translate(-50%, -50%)",
-            }}
-          />
-        </div>
+   
+<img
+  src="/progress.png"
+  alt=""
+  className={`absolute top-1/2 z-20 h-12 w-12 object-contain transition-all duration-[2200ms] ease-out ${
+    isFinishing ? "snail-pulse" : ""
+  }`}
+  style={{
+    left: `${progress}%`,
+    transform: "translate(-50%, -50%)",
+  }}
+/>
+  </div>
 
-       
-        <span className="shrink-0  bg-gradient-to-b from-[#F5C477] via-[#D99545] to-[#A96832] bg-clip-text text-lg font-extrabold text-transparent">
-          {Math.round(progress)} %
-        </span>
-      </div>
+  <span className="shrink-0 bg-gradient-to-b from-[#F5C477] via-[#D99545] to-[#A96832] bg-clip-text text-lg font-extrabold text-transparent">
+    {Math.round(progress)} %
+  </span>
+</div>
 
 
 

@@ -9,6 +9,9 @@ import { useQuizResult } from "../hooks/use-quiz-result";
 import QuizButton from "@/components/shared/quiz-button";
 import { useState } from "react";
 import CertificateDialog from "./certificate-dialog";
+import { useEffect } from "react";
+import confetti from "canvas-confetti";
+
 
 interface QuizResultProps {
   answers: QuizAnswer[];
@@ -19,9 +22,70 @@ const QuizResult = ({ answers, onRestart }: QuizResultProps) => {
   const t = useTranslations("Quiz");
   const { winningPastries } = useQuizResult(answers);
   const [isCertificateOpen, setIsCertificateOpen] = useState(false);
+
+useEffect(() => {
+  const timeout = setTimeout(() => {
+    // Középső nagy konfettirobbanás
+    confetti({
+      particleCount: 180,
+      spread: 120,
+      startVelocity: 55,
+      origin: {
+        x: 0.5,
+        y: 0.6,
+      },
+      colors: [
+        "#F9C46B",
+        "#F5A623",
+        "#E88725",
+        "#D78E55",
+        "#E8C9A8",
+        "#FFF0E1",
+      ],
+      scalar: 1.4,
+      gravity: 0.8,
+      ticks: 250,
+      zIndex: 100,
+    });
+
+    // Bal oldal
+    confetti({
+      particleCount: 90,
+      angle: 60,
+      spread: 75,
+      startVelocity: 50,
+      origin: {
+        x: 0,
+        y: 0.65,
+      },
+      colors: ["#F9C46B", "#F5A623", "#D78E55", "#E88725"],
+      scalar: 1.3,
+      zIndex: 100,
+    });
+
+    // Jobb oldal
+    confetti({
+      particleCount: 90,
+      angle: 120,
+      spread: 75,
+      startVelocity: 50,
+      origin: {
+        x: 1,
+        y: 0.65,
+      },
+      colors: ["#F9C46B", "#F5A623", "#D78E55", "#E88725"],
+      scalar: 1.3,
+      zIndex: 100,
+    });
+  }, 800);
+
+  return () => clearTimeout(timeout);
+}, []);
+
+
   return (
-    <main className="min-h-screen bg-[#FFF8EE] px-4 py-10">
-      <div className="mx-auto flex w-full max-w-2xl flex-col items-center gap-8">
+    <main className="animate-result-enter min-h-screen bg-[#FFF8EE] px-4 py-10">
+      <div className="mx-auto flex w-full max-w-2xl flex-col items-center gap-5">
         <div className="text-center">
           <div className="mb-2 flex items-center justify-center gap-2 text-[#D78E55]">
             <img src="/sparkles_result.png" className="w-8" />
@@ -90,7 +154,7 @@ const QuizResult = ({ answers, onRestart }: QuizResultProps) => {
             label={t("result.download")}
             icon={Download}
             onClick={() => setIsCertificateOpen(true)}
-            variant="raspberry"
+            variant="caramel"
 
           />
 

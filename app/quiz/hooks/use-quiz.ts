@@ -1,9 +1,10 @@
+
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 import { questions } from "../data/questions";
-import type {  QuizState } from "../types/quiz";
+import type { QuizState } from "../types/quiz";
 
 const INITIAL_STATE: QuizState = {
   currentQuestionIndex: 0,
@@ -11,8 +12,13 @@ const INITIAL_STATE: QuizState = {
   isCompleted: false,
 };
 
+const FINISH_ANIMATION_DURATION = 3000
+const FINISH_PROGRESS_DURATION = 2200;
+const FINISH_RESULT_DELAY = 800;;
+
 export const useQuiz = () => {
   const [state, setState] = useState<QuizState>(INITIAL_STATE);
+  const [isFinishing, setIsFinishing] = useState(false);
 
   const currentQuestion = questions[state.currentQuestionIndex];
 
@@ -21,7 +27,25 @@ export const useQuiz = () => {
       (answer) => answer.questionId === currentQuestion?.id,
     )?.answerId ?? null;
 
+  // Az utolsó kérdés befejező animációja
+useEffect(() => {
+  if (!isFinishing) return;
+
+  const timeout = setTimeout(() => {
+    setState((prev) => ({
+      ...prev,
+      isCompleted: true,
+    }));
+
+    setIsFinishing(false);
+  }, FINISH_PROGRESS_DURATION + FINISH_RESULT_DELAY);
+
+  return () => clearTimeout(timeout);
+}, [isFinishing]);
+
   const selectAnswer = (answerId: string) => {
+    if (isFinishing) return;
+
     setState((prev) => {
       const currentQuestion = questions[prev.currentQuestionIndex];
 
@@ -45,14 +69,10 @@ export const useQuiz = () => {
   };
 
   const nextQuestion = () => {
-    if (!selectedAnswer) return;
+    if (!selectedAnswer || isFinishing) return;
 
     if (state.currentQuestionIndex === questions.length - 1) {
-      setState((prev) => ({
-        ...prev,
-        isCompleted: true,
-      }));
-
+      setIsFinishing(true);
       return;
     }
 
@@ -63,7 +83,7 @@ export const useQuiz = () => {
   };
 
   const previousQuestion = () => {
-    if (state.currentQuestionIndex === 0) return;
+    if (state.currentQuestionIndex === 0 || isFinishing) return;
 
     setState((prev) => ({
       ...prev,
@@ -72,6 +92,7 @@ export const useQuiz = () => {
   };
 
   const restartQuiz = () => {
+    setIsFinishing(false);
     setState(INITIAL_STATE);
   };
 
@@ -81,9 +102,10 @@ export const useQuiz = () => {
     selectedAnswer,
     answers: state.answers,
     isCompleted: state.isCompleted,
+    isFinishing,
     totalQuestions: questions.length,
-    canGoBack: state.currentQuestionIndex > 0,
-    canGoNext: Boolean(selectedAnswer),
+    canGoBack: state.currentQuestionIndex > 0 && !isFinishing,
+    canGoNext: Boolean(selectedAnswer) && !isFinishing,
     selectAnswer,
     nextQuestion,
     previousQuestion,
