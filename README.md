@@ -1,36 +1,121 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# BakeMe – Fedezd fel a péksüti személyiséged!
 
-## Getting Started
+A BakeMe egy játékos személyiségteszt, amely megmutatja, melyik péksüti képviseli leginkább a személyiségedet.
 
-First, run the development server:
+Válaszolj 8 szórakoztató kérdésre, ismerd meg a rád jellemző tulajdonságokat, és fedezd fel a saját péksüti személyiségedet!
+
+##  Funkciók
+
+- **Személyiségteszt:** 8 kérdésből álló interaktív kvíz.
+- **Péksüti személyiségek:** 8 különböző péksüti karakter.
+- **Személyre szabott eredmény:** részletes személyiségleírás és tulajdonságok.
+- **Többnyelvű támogatás:** magyar és angol nyelv.
+- **Egyedi felhasználói felület:** játékos, péksüti-inspirálta dizájn és animációk.
+- **Reszponzív megjelenés:** különböző képernyőméretekhez igazodó felület.
+
+##  Péksüti karakterek
+
+A teszt jelenleg 8 különböző karaktert tartalmaz:
+
+| Péksüti | Jellemző tulajdonságok |
+|---|---|
+| Croissant | Függetlenség, kifinomultság, spontaneitás |
+| Kakaós csiga | Szenvedély, érzelmesség, intenzitás |
+| Pogácsa | Társaságkedvelés, megbízhatóság, egyenesség |
+| Túrós táska | Empátia, gondoskodás, őszinteség |
+| Almás rétes | Nyugalom, bölcsesség, megfontoltság |
+| Mákos rétes | Egyediség, függetlenség, mélység |
+| Sajtos stangli | Bátorság, magabiztosság, határozottság |
+| Lekváros bukta | Optimizmus, játékosság, spontaneitás |
+
+##  Technológiai háttér
+
+- **Framework:** Next.js
+- **UI Library:** React
+- **Nyelv:** TypeScript
+- **Styling:** Tailwind CSS
+- **Ikonok:** Lucide React
+- **Nemzetköziesítés:** next-intl
+
+##  Projektstruktúra
+
+A projekt a Next.js App Router architektúráját követi, moduláris felépítéssel.
+
+```text
+src/
+└── app/
+    ├── [locale]/
+    │   ├── layout.tsx
+    │   ├── page.tsx
+    │   └── quiz/
+    │       └── page.tsx
+    ├── landing/
+    │   ├── components/
+    │   ├── hooks/
+    │   └── types/
+    ├── quiz/
+    │   ├── components/
+    │   ├── data/
+    │   ├── hooks/
+    │   └── types/
+    └── ...
+```
+
+##  Telepítés és futtatás
+
+### Előfeltételek
+
+- Node.js
+- npm
+
+### Repository klónozása
+
+```bash
+git clone <repository-url>
+cd bakeme
+```
+
+### Függőségek telepítése
+
+```bash
+npm install
+```
+
+### Fejlesztői szerver indítása
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Az alkalmazás a következő címen érhető el:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+##  Dizájnkoncepció
 
-## Learn More
+A BakeMe vizuális világa a pékségek hangulatából és a kedves, játékos süteményillusztrációkból merít inspirációt.
 
-To learn more about Next.js, take a look at the following resources:
+Főbb vizuális elemek:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Krémfehér és bézs háttérszínek.
+- Karamellás és arany-narancs gradientek.
+- Kakaóbarna szövegek és kontúrok.
+- Egyedi, kawaii stílusú péksüti karakterek.
+- Keksz ihlette UI-elemek.
+- Finom átmenetek és játékos animációk.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+##  Nyelvi támogatás
 
-## Deploy on Vercel
+Az alkalmazás magyar és angol nyelven is használható.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+A fordítások külön nyelvi fájlokban találhatók, így a tartalom és a kvíz mindkét nyelven megjeleníthető.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+##  Projekt állapota
+
+A BakeMe jelenleg fejlesztés alatt áll.
+
+A projekt folyamatosan bővül új funkciókkal, vizuális fejlesztésekkel és animációkkal.
+
+---
+
+**Készült szeretettel és egy csipetnyi péksüti-varázslattal. **
