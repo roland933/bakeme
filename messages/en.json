@@ -3,12 +3,12 @@
   "Landing": {
     "tagline": "A little personality quiz",
     "badge": "DISCOVER YOUR INNER PASTRY",
-    "title": "What's your pastry personality?",
+    "title": "What's your pastry vibe?",
     "description": "Are you sweet, flaky, a little dramatic or simply irresistible? Take our fun little quiz and discover which pastry matches your personality!",
     "start": "Let's get started",
     "duration": "8 questions · 2 minutes · 1 pastry personality",
-     "sweet": "Sweet",
-     "motto": "Let's find out"
+    "sweet": "Sweet",
+    "motto": "Let's find out"
   },
   "Features": {
     "questions": "Fun questions",
