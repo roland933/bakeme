@@ -11,6 +11,7 @@ import { useState } from "react";
 import CertificateDialog from "./certificate-dialog";
 import { useEffect } from "react";
 import confetti from "canvas-confetti";
+import { useAudio } from "@/components/providers/audio-provider";
 
 
 interface QuizResultProps {
@@ -22,10 +23,12 @@ const QuizResult = ({ answers, onRestart }: QuizResultProps) => {
   const t = useTranslations("Quiz");
   const { winningPastries } = useQuizResult(answers);
   const [isCertificateOpen, setIsCertificateOpen] = useState(false);
+  const { playConfetti,stopBackground } = useAudio();
 
-useEffect(() => {
+  useEffect(() => {
+  stopBackground();
   const timeout = setTimeout(() => {
-    // Középső nagy konfettirobbanás
+    void playConfetti()
     confetti({
       particleCount: 180,
       spread: 120,
@@ -80,7 +83,7 @@ useEffect(() => {
   }, 800);
 
   return () => clearTimeout(timeout);
-}, []);
+}, [playConfetti]);
 
 
   return (
@@ -144,7 +147,7 @@ useEffect(() => {
           <QuizButton
             type="Button"
             label={t("result.restart")}
-            icon={RotateCcw}
+           
             onClick={onRestart}
 
           />
@@ -152,7 +155,7 @@ useEffect(() => {
           <QuizButton
             type="Button"
             label={t("result.download")}
-            icon={Download}
+           
             onClick={() => setIsCertificateOpen(true)}
             variant="caramel"
 

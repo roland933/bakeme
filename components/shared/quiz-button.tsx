@@ -1,14 +1,15 @@
 
 import Link from "next/link";
-import type { LucideIcon } from "lucide-react";
+import type { ReactNode } from "react";
 
 export type QuizButtonType = "Link" | "Button";
 export type QuizButtonVariant = "default" | "raspberry" | "caramel";
 
 export interface QuizButtonProps {
   type: QuizButtonType;
-  label: string;
-  icon?: LucideIcon;
+  label?: string;
+  iconPosition?: "left" | "right"
+  icon?: ReactNode;
   href?: string;
   onClick?: () => void;
   disabled?: boolean;
@@ -19,11 +20,12 @@ export interface QuizButtonProps {
 const QuizButton = ({
   type,
   label,
-  icon: Icon,
+  icon,
   href,
   onClick,
   disabled = false,
   variant = "default",
+  iconPosition="right",
   className = "",
 }: QuizButtonProps) => {
   const baseStyles =
@@ -31,14 +33,14 @@ const QuizButton = ({
 
   const variants: Record<QuizButtonVariant, string> = {
     default:
-      "border border-[#E8C9A8] bg-gradient-to-b from-[#FFFCF6] to-[#F8E8D4] text-[#80543A] shadow-[0_3px_0_#D9B58F,0_5px_10px_rgba(105,65,35,0.10)] hover:brightness--[0.98]",
+      "border border-[#E8C9A8] bg-gradient-to-b from-[#FFFCF6] to-[#F8E8D4] text-[#80543A] shadow-[0_3px_0_#D9B58F,0_5px_10px_rgba(105,65,35,0.10)] hover:brightness-[0.98]",
 
     raspberry:
       "border border-[#D94F69] bg-gradient-to-b from-[#FF8C9B] via-[#F46B82] to-[#E94D6C] text-white shadow-[0_3px_0_#B83C57,0_5px_12px_rgba(190,65,85,0.20)] hover:brightness-105",
+
     caramel:
-  "border border-[#C58A43] bg-gradient-to-b from-[#F9D18B] via-[#EBAE55] to-[#D58A35] text-[#704326] shadow-[0_3px_0_#A96832,0_5px_12px_rgba(140,85,35,0.20)] hover:brightness-105",
-  
-    };
+      "border border-[#C58A43] bg-gradient-to-b from-[#F9D18B] via-[#EBAE55] to-[#D58A35] text-[#704326] shadow-[0_3px_0_#A96832,0_5px_12px_rgba(140,85,35,0.20)] hover:brightness-105",
+  };
 
   const styles = `${baseStyles} ${variants[variant]} ${className}`;
 
@@ -52,8 +54,11 @@ const QuizButton = ({
         </>
       )}
 
-      <span className="relative z-10">{label}</span>
-      {Icon && <Icon size={18} className="relative z-10" />}
+      {icon && iconPosition =="left"  && <span className="relative z-10 flex items-center">{icon}</span>}
+
+     {label && <span className="relative z-10">{label}</span>
+} 
+      {icon && iconPosition =="right"  && <span className="relative z-10 flex items-center">{icon}</span>}
     </>
   );
 

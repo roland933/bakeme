@@ -1,3 +1,4 @@
+
 import type { QuizAnswer } from "../types/quiz";
 import type { PastryType } from "../types/pastry";
 import type { QuizResult } from "../types/result";
@@ -13,8 +14,11 @@ export const getQuizResult = (answers: QuizAnswer[]): QuizResult => {
     .filter(([, score]) => score === highestScore)
     .map(([pastry]) => pastry as PastryType);
 
+  const randomIndex = Math.floor(Math.random() * winningPastries.length);
+  const winner = winningPastries[randomIndex];
+
   return {
     scores,
-    winningPastries,
+    winningPastries: [winner],
   };
 };

@@ -6,7 +6,7 @@ export const useSound = () => {
   const backgroundMusic = useRef<HTMLAudioElement | null>(null);
   const confettiSound = useRef<HTMLAudioElement | null>(null);
 
-  const [volume, setVolume] = useState(0.2);
+  const [volume, setVolume] = useState(0.09);
   const [isMuted, setIsMuted] = useState(false);
   const [isPlaying, setIsPlaying] = useState(false);
 

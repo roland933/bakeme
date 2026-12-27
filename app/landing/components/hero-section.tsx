@@ -35,7 +35,7 @@ export default function HeroSection() {
         <QuizButton
           type="Button"
           label={t("start")}
-          icon={ArrowRight}
+          icon={<img src="/icons/next-arrow.png" className="w-6"/>}
           onClick={handleStartQuiz}
         />
 

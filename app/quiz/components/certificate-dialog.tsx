@@ -113,7 +113,7 @@ const CertificateDialog = ({
           <QuizButton
             type="Button"
             label={isDownloading ? t("downloading") : t("download")}
-            icon={Download}
+           
             onClick={downloadCertificate}
             disabled={isDownloading}
             className="mt-6 w-full bg-[#D78E55] text-white hover:bg-[#C77B43]"

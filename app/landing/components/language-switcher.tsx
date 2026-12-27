@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useLocale } from "next-intl";
@@ -27,7 +26,16 @@ export default function LanguageSwitcher() {
   };
 
   return (
-    <div className="flex items-center rounded-full bg-[#F0E5D7] p-1">
+    <div
+      className="
+        inline-flex items-center gap-1
+        rounded-full
+        border border-[#D8B184]
+        bg-gradient-to-b from-[#F5E5CE] to-[#E8D0B2]
+        p-1
+        shadow-[inset_0_1px_3px_rgba(105,65,35,0.12)]
+      "
+    >
       {languages.map((language) => {
         const isActive = locale === language.code;
 
@@ -35,9 +43,7 @@ export default function LanguageSwitcher() {
           <button
             key={language.code}
             type="button"
-            onClick={() =>
-              handleLanguageChange(language.code)
-            }
+            onClick={() => handleLanguageChange(language.code)}
             disabled={isPending}
             aria-label={
               language.code === "hu"
@@ -45,11 +51,36 @@ export default function LanguageSwitcher() {
                 : "English language"
             }
             aria-pressed={isActive}
-            className={`hover:cursor-pointer flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-bold transition ${
-              isActive
-                ? "bg-white text-[#68432F] shadow-sm"
-                : "text-[#947A65] hover:text-[#68432F]"
-            } disabled:opacity-50`}
+            className={`
+              flex items-center gap-1.5
+              rounded-full
+              px-3 py-2
+              text-sm font-bold
+              transition-all duration-200
+              hover:cursor-pointer
+
+              ${
+                isActive
+                  ? `
+                    border border-[#C58A43]
+                    bg-gradient-to-b
+                    from-[#F9D18B]
+                    via-[#EBAE55]
+                    to-[#D58A35]
+                    text-[#704326]
+                    shadow-[0_2px_0_#A96832,0_3px_5px_rgba(105,65,35,0.15)]
+                  `
+                  : `
+                    border border-transparent
+                    text-[#9A7655]
+                    hover:bg-[#F9EBD8]
+                    hover:text-[#704326]
+                  `
+              }
+
+              disabled:cursor-not-allowed
+              disabled:opacity-50
+            `}
           >
             <span>{language.flag}</span>
             {language.label}

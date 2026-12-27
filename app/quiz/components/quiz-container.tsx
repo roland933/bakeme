@@ -6,7 +6,13 @@ import { useQuizQuestions } from "../hooks/use-quiz-questions";
 import CookieBadge from "./cookie-badge";
 import QuizResult from "./quiz-result";
 import { useTranslations } from "next-intl";
+import { Play, Pause } from "lucide-react";
 import { useAudio } from "@/components/providers/audio-provider";
+import QuizDebugPanel from "./quiz-debug-panel";
+import { useQuizResult } from "../hooks/use-quiz-result";
+import QuizProgress from "./quiz-progress";
+import QuizHeader from "./quiz-header";
+import MainLayout from "@/components/layout/MainLayout";
 
 const QuizContainer = () => {
 
@@ -35,8 +41,21 @@ const QuizContainer = () => {
     ? 100
     : (currentQuestionIndex / totalQuestions) * 100;
 
- 
+  const {
+    isPlaying,
+    playBackground,
+    stopBackground,
+  } = useAudio();
 
+  const toggleBackground = () => {
+    if (isPlaying) {
+      stopBackground();
+    } else {
+      void playBackground();
+    }
+  };
+
+  const { scores } = useQuizResult(answers);
 
 
   if (isCompleted) {
@@ -44,43 +63,18 @@ const QuizContainer = () => {
   }
 
 
-
   if (!currentQuestion) return null;
 
   return (
-    <main className="min-h-screen bg-[#FFF8EE] px-4 py-6">
+    <MainLayout>
       <div className="mx-auto flex w-full max-w-2xl flex-col gap-5">
-        <header className="flex items-center justify-center">
-          <img src="/logo.png" className="w-50" />
-        </header>
 
-        <div className="mx-auto flex w-full max-w-[94%] items-center gap-3">
-          <div className="relative mr-6 flex-1">
-            {/* Progress track */}
-            <div className="relative h-4 overflow-hidden rounded-full border border-[#D8A66F] bg-[#FFF8EE] p-[2px] shadow-[inset_0_1px_3px_rgba(105,65,35,0.12)]">
-              <div
-                className="h-full rounded-full bg-gradient-to-r from-[#F9C46B] via-[#F5A623] to-[#E88725] transition-all duration-[2200ms] ease-out "
-                style={{ width: `${progress}%` }}
-              />
-            </div>
+        <QuizHeader isPlaying={isPlaying} onClick ={ toggleBackground}/>
 
-            <img
-              src="/progress.png"
-              alt=""
-              className={`absolute top-1/2 z-20 h-12 w-12 object-contain transition-all duration-[2200ms] ease-out ${
-                isFinishing ? "snail-pulse" : ""
-              }`}
-              style={{
-                left: `${progress}%`,
-                transform: "translate(-50%, -50%)",
-              }}
-            />
-          </div>
-
-          <span className="shrink-0 bg-gradient-to-b from-[#F5C477] via-[#D99545] to-[#A96832] bg-clip-text text-lg font-extrabold text-transparent">
-            {Math.round(progress)} %
-          </span>
-        </div>
+        <QuizProgress progress={progress} 
+                      isFinishing={isFinishing}
+                      
+                      />
 
         <section className="rounded-3xl  border border-[#E8C9A8] bg-gradient-to-b from-[#FFFCF6] to-[#F8E8D4] p-6 shadow-sm sm:p-6">
           <img src="/question.png" className="object-contain w-20" />
@@ -101,11 +95,10 @@ const QuizContainer = () => {
                   key={answer.id}
                   type="button"
                   onClick={() => selectAnswer(answer.id)}
-                  className={`hover:cursor-pointer flex w-full items-center gap-4 rounded-xl border p-4 text-left transition-all ${
-                    isSelected
+                  className={`hover:cursor-pointer flex w-full items-center gap-4 rounded-xl border p-4 text-left transition-all ${isSelected
                       ? "border-[#D78E55] bg-[#FFF0E1]"
                       : "border-[#EADCCB] bg-[#FFFCF6] hover:border-[#D78E55] hover:bg-[#FFFAF5]"
-                  }`}
+                    }`}
                 >
                   <CookieBadge>{String.fromCharCode(65 + index)}</CookieBadge>
 
@@ -120,22 +113,26 @@ const QuizContainer = () => {
 
         <div className="flex items-center justify-center gap-2">
           <QuizButton
+            iconPosition="left"
             onClick={previousQuestion}
             disabled={!canGoBack}
-            label={t("navigation.back")}
+           
             type="Button"
+            icon={<img src="/icons/back-arrow.png" className="w-8" />}
           />
 
           <QuizButton
             onClick={nextQuestion}
             variant="caramel"
+            icon={<img src="/icons/next-arrow.png" className="w-8" />}
             disabled={!canGoNext}
-            label={t("navigation.next")}
+          
             type="Button"
           />
         </div>
       </div>
-    </main>
+      <QuizDebugPanel scores={scores} answers={answers} />
+   </MainLayout>
   );
 };
 
