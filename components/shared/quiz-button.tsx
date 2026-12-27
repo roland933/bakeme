@@ -29,7 +29,7 @@ const QuizButton = ({
   className = "",
 }: QuizButtonProps) => {
   const baseStyles =
-    "hover:cursor-pointer relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-xl px-6 py-3 text-md font-semibold transition-all duration-200 active:scale-[0.98]";
+    "hover:cursor-pointer relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-xl px-5 py-3 text-md font-semibold transition-all duration-200 active:scale-[0.98]";
 
   const variants: Record<QuizButtonVariant, string> = {
     default:
