@@ -22,7 +22,7 @@
     "title": "Tedd személyessé!",
     "description": "Milyen nevet írhatunk az igazolványodra?",
     "nameLabel": "Név (nem kötelező)",
-    "namePlaceholder": "Pl. Roland",
+    "namePlaceholder": "Neved",
     "optional": "Név nélkül is elkészítheted az igazolványodat.",
     "download": "Igazolvány letöltése",
     "downloading": "Letöltés folyamatban...",

@@ -116,7 +116,7 @@ const CertificateDialog = ({
            
             onClick={downloadCertificate}
             disabled={isDownloading}
-            className="mt-6 w-full bg-[#D78E55] text-white hover:bg-[#C77B43]"
+            className="mt-6 w-full"
           />
         </div>
       </div>

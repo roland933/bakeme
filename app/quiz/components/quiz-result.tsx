@@ -12,7 +12,7 @@ import CertificateDialog from "./certificate-dialog";
 import { useEffect } from "react";
 import confetti from "canvas-confetti";
 import { useAudio } from "@/components/providers/audio-provider";
-
+import MainLayout from "@/components/layout/MainLayout";
 
 interface QuizResultProps {
   answers: QuizAnswer[];
@@ -23,71 +23,70 @@ const QuizResult = ({ answers, onRestart }: QuizResultProps) => {
   const t = useTranslations("Quiz");
   const { winningPastries } = useQuizResult(answers);
   const [isCertificateOpen, setIsCertificateOpen] = useState(false);
-  const { playConfetti,stopBackground } = useAudio();
+  const { playConfetti, stopBackground } = useAudio();
 
   useEffect(() => {
-  stopBackground();
-  const timeout = setTimeout(() => {
-    void playConfetti()
-    confetti({
-      particleCount: 180,
-      spread: 120,
-      startVelocity: 55,
-      origin: {
-        x: 0.5,
-        y: 0.6,
-      },
-      colors: [
-        "#F9C46B",
-        "#F5A623",
-        "#E88725",
-        "#D78E55",
-        "#E8C9A8",
-        "#FFF0E1",
-      ],
-      scalar: 1.4,
-      gravity: 0.8,
-      ticks: 250,
-      zIndex: 100,
-    });
+    stopBackground();
+    const timeout = setTimeout(() => {
+      void playConfetti();
+      confetti({
+        particleCount: 180,
+        spread: 120,
+        startVelocity: 55,
+        origin: {
+          x: 0.5,
+          y: 0.6,
+        },
+        colors: [
+          "#F9C46B",
+          "#F5A623",
+          "#E88725",
+          "#D78E55",
+          "#E8C9A8",
+          "#FFF0E1",
+        ],
+        scalar: 1.4,
+        gravity: 0.8,
+        ticks: 250,
+        zIndex: 100,
+      });
 
-    // Bal oldal
-    confetti({
-      particleCount: 90,
-      angle: 60,
-      spread: 75,
-      startVelocity: 50,
-      origin: {
-        x: 0,
-        y: 0.65,
-      },
-      colors: ["#F9C46B", "#F5A623", "#D78E55", "#E88725"],
-      scalar: 1.3,
-      zIndex: 100,
-    });
+      // Bal oldal
+      confetti({
+        particleCount: 90,
+        angle: 60,
+        spread: 75,
+        startVelocity: 50,
+        origin: {
+          x: 0,
+          y: 0.65,
+        },
+        colors: ["#F9C46B", "#F5A623", "#D78E55", "#E88725"],
+        scalar: 1.3,
+        zIndex: 100,
+      });
 
-    // Jobb oldal
-    confetti({
-      particleCount: 90,
-      angle: 120,
-      spread: 75,
-      startVelocity: 50,
-      origin: {
-        x: 1,
-        y: 0.65,
-      },
-      colors: ["#F9C46B", "#F5A623", "#D78E55", "#E88725"],
-      scalar: 1.3,
-      zIndex: 100,
-    });
-  }, 800);
+      // Jobb oldal
+      confetti({
+        particleCount: 90,
+        angle: 120,
+        spread: 75,
+        startVelocity: 50,
+        origin: {
+          x: 1,
+          y: 0.65,
+        },
+        colors: ["#F9C46B", "#F5A623", "#D78E55", "#E88725"],
+        scalar: 1.3,
+        zIndex: 100,
+      });
+    }, 800);
 
-  return () => clearTimeout(timeout);
-}, [playConfetti]);
-
+    return () => clearTimeout(timeout);
+  }, [playConfetti]);
 
   return (
-    <main className="animate-result-enter min-h-screen bg-[#FFF8EE] px-4 py-10">
+    <MainLayout className="animate-result-enter min-h-screen bg-[#FFF8EE] px-4 py-10">
       <div className="mx-auto flex w-full max-w-2xl flex-col items-center gap-5">
         <div className="text-center">
           <div className="mb-2 flex items-center justify-center gap-2 text-[#D78E55]">
@@ -106,7 +105,15 @@ const QuizResult = ({ answers, onRestart }: QuizResultProps) => {
         {winningPastries.map((pastry) => (
           <section
             key={pastry.id}
-            className="w-full overflow-hidden rounded-3xl border border-[#E8C9A8] bg-gradient-to-b from-[#FFFCF6] to-[#F8E8D4] p-6 text-center shadow-sm sm:p-5"
+            className="w-full overflow-hidden
+    rounded-3xl
+    border border-[#E8C9A8]
+    bg-gradient-to-b
+    from-[#FBE8CC]
+    via-[#F7DFC0]
+    to-[#F2D2AC]
+    p-6 text-center
+    shadow-sm sm:p-5"
           >
             <div className="relative mx-auto  aspect-square w-full max-w-80 sm:max-w-96">
               <Image
@@ -119,7 +126,7 @@ const QuizResult = ({ answers, onRestart }: QuizResultProps) => {
               />
             </div>
 
-            <span className="inline-block rounded-full bg-[#FFF8EE] border border-[#E8C9A8] shadow-sm px-4 py-1.5 text-sm font-bold text-[#B8753F]">
+            <span className="inline-block rounded-full  px-4 py-1.5 text-md font-bold text-[#B8753F]">
               {pastry.personality}
             </span>
 
@@ -147,33 +154,26 @@ const QuizResult = ({ answers, onRestart }: QuizResultProps) => {
           <QuizButton
             type="Button"
             label={t("result.restart")}
-           
             onClick={onRestart}
-
           />
 
           <QuizButton
             type="Button"
             label={t("result.download")}
-           
             onClick={() => setIsCertificateOpen(true)}
             variant="caramel"
-
           />
-
         </div>
 
         {winningPastries[0] && (
-  <CertificateDialog
-    pastry={winningPastries[0]}
-    open={isCertificateOpen}
-    onClose={() => setIsCertificateOpen(false)}
-  />
-)}
-
+          <CertificateDialog
+            pastry={winningPastries[0]}
+            open={isCertificateOpen}
+            onClose={() => setIsCertificateOpen(false)}
+          />
+        )}
       </div>
-    </main>
-
+    </MainLayout>
   );
 };
 

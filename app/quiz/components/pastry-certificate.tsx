@@ -18,13 +18,13 @@ const PastryCertificate = ({
 }: PastryCertificateProps) => {
   return (
     <div
-      className="w-[600px] overflow-hidden rounded-[32px] border-2 border-[#E8C9A8] bg-gradient-to-b from-[#FFFCF6] to-[#F8E8D4] p-10 text-center"
+      className="w-[600px] overflow-hidden   bg-gradient-to-b from-[#FBE8CC]
+    via-[#F7DFC0]
+    to-[#F2D2AC] p-10 text-center"
       style={{ fontFamily: "Arial, sans-serif" }}
     >
       <div className="flex items-center justify-between border-b border-[#E8C9A8] pb-5">
-        <span className="text-3xl font-bold text-[#573B2C]">
-          BakeMe
-        </span>
+        <img src="/logo.png" className="w-35"/>
         <span className="rounded-full bg-[#FFF0E1] px-4 py-2 text-xs font-bold tracking-widest text-[#B8753F]">
           {translations.title}
         </span>

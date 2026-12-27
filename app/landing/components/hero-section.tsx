@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useTranslations } from "next-intl";
@@ -16,58 +17,148 @@ export default function HeroSection() {
   };
 
   return (
-    <section className="grid items-center gap-8 py-8 md:min-h-[490px] md:grid-cols-2 md:gap-12 md:py-8">
-     
-      <div className="flex flex-col items-center text-center md:items-start md:text-left">
-        <div className="mb-6 flex items-center gap-2 rounded-full border border-[#E8C994] bg-[#FFF6E5] px-4 py-2 text-xs font-bold tracking-widest text-[#98602E]">
+    <section
+      className="
+        grid items-center gap-8
+        py-6 sm:gap-10 sm:py-8
+        xl:min-h-[490px] xl:grid-cols-2 xl:gap-12 xl:py-8
+      "
+    >
+   
+      <div
+        className="
+         flex flex-col items-center text-center
+         xl:items-start xl:text-left
+        "
+      >
+        <div
+          className="
+            mb-4 sm:mb-5
+            flex items-center gap-2
+            rounded-full border border-[#E8C994]
+            bg-[#FFF6E5]
+            px-3 py-1.5 sm:px-4 sm:py-2
+            text-[10px] sm:text-xs
+            font-bold tracking-widest text-[#98602E]
+          "
+        >
           {t("badge")}
         </div>
 
-        <h1 className="font-display max-w-xl text-5xl font-black leading-[1.1] tracking-tight text-[#603B29] sm:text-6xl lg:text-7xl">
+        <h1
+          className="
+            font-display max-w-xl
+            text-4xl font-black leading-[1.1] tracking-tight
+            text-[#603B29]
+            sm:text-5xl
+            lg:text-6xl xl:text-7xl
+          "
+        >
           {t("title")}
         </h1>
 
-        <p className="mb-8 mt-7 max-w-md text-lg leading-relaxed text-[#806047]">
+        <p
+          className="
+            mb-6 mt-5 sm:mb-7 sm:mt-6
+            max-w-md
+            text-base leading-relaxed
+            text-[#806047]
+            sm:text-lg
+          "
+        >
           {t("description")}
         </p>
 
         <QuizButton
           type="Button"
           label={t("start")}
-          icon={<img src="/icons/next-arrow.png" alt="" className="w-6" />}
+          icon={
+            <img
+              src="/icons/next-arrow.png"
+              alt=""
+              className="w-5 sm:w-6"
+            />
+          }
           onClick={handleStartQuiz}
         />
 
-        <p className="mt-4 ml-3 text-sm font-medium text-[#947254]">
+        <p className="mt-3 text-xs font-medium text-[#947254] sm:text-sm">
           {t("duration")}
         </p>
       </div>
 
-      
-      <div className="relative flex items-center justify-center">
-        <div className="absolute h-72 w-72 rounded-full bg-[#F0D8B9] blur-3xl sm:h-96 sm:w-96" />
+      {/* Hero image */}
+      <div
+        className="
+          relative mx-auto flex w-full max-w-[480px]
+          items-center justify-center
+          lg:max-w-[500px]
+        "
+      >
+       
+        <div
+          className="
+            absolute h-80 w-80 rounded-full
+            bg-[#F0D8B9] blur-3xl
+            sm:h-96 sm:w-96
+          "
+        />
 
-        <div className="relative flex aspect-square max-h-[350px] w-full max-w-[500px]">
+        <div
+          className="
+            relative flex aspect-square w-full
+            max-h-[400px]
+            sm:max-h-[440px]
+            lg:max-h-[350px]
+          "
+        >
           <img
             src="/bakeme.png"
-            alt="BakeMe péksüti karakterek"
-            className="w-full rounded-[3rem] border border-[#E9D7C2] object-cover shadow-xl shadow-amber-900/5"
+            alt="BakeMe pastry characters"
+            className="
+              w-full rounded-[2rem]
+              border border-[#E9D7C2]
+              object-cover
+              shadow-xl shadow-amber-900/5
+              sm:rounded-[2.5rem]
+              lg:rounded-[3rem]
+            "
           />
 
-         
-          <div className="absolute -right-3 top-12 rounded-2xl bg-[#FFFCF6] px-3 py-2 text-sm font-bold text-[#603B29] shadow-md sm:-right-6">
+          {/* Sweet label */}
+          <div
+            className="
+              absolute -right-2 top-8
+              rounded-2xl bg-[#FFFCF6]
+              px-2.5 py-1.5
+              text-xs font-bold text-[#603B29]
+              shadow-md
+              sm:-right-3 sm:top-10 sm:px-3 sm:py-2 sm:text-sm
+              lg:-right-6 lg:top-12
+            "
+          >
             <div className="flex items-center justify-center gap-1">
               <img
                 src="/icons/heart.png"
                 alt=""
-                className="w-5 object-contain"
+                className="w-4 object-contain sm:w-5"
               />
               <span>{t("sweet")}?</span>
             </div>
           </div>
 
-        
-          <div className="absolute -bottom-4 left-4 rounded-2xl bg-[#FFFCF6] px-4 py-3 text-sm font-bold text-[#603B29] shadow-md sm:left-8">
+          {/* Motto label */}
+          <div
+            className="
+              absolute -bottom-3 left-3
+              rounded-2xl bg-[#FFFCF6]
+              px-3 py-2
+              text-xs font-bold text-[#603B29]
+              shadow-md
+              sm:-bottom-4 sm:left-6 sm:px-4 sm:py-3 sm:text-sm
+              lg:left-8
+            "
+          >
             {t("motto")}!
           </div>
         </div>

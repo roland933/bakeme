@@ -28,7 +28,7 @@ export default function LanguageSwitcher() {
   return (
     <div
       className="
-        inline-flex items-center gap-1
+        inline-flex items-center gap-0.5 sm:gap-1
         rounded-full
         border border-[#D8B184]
         bg-gradient-to-b from-[#F5E5CE] to-[#E8D0B2]
@@ -52,11 +52,12 @@ export default function LanguageSwitcher() {
             }
             aria-pressed={isActive}
             className={`
-              flex items-center gap-1.5
+              flex items-center gap-1
               rounded-full
-              px-3 py-2
-              text-sm font-bold
+              px-2.5 py-1.5
+              text-xs font-bold
               transition-all duration-200
+              sm:gap-1.5 sm:px-3 sm:py-2 sm:text-sm
               hover:cursor-pointer
 
               ${

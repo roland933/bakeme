@@ -6,7 +6,6 @@ import { useQuizQuestions } from "../hooks/use-quiz-questions";
 import CookieBadge from "./cookie-badge";
 import QuizResult from "./quiz-result";
 import { useTranslations } from "next-intl";
-import { Play, Pause } from "lucide-react";
 import { useAudio } from "@/components/providers/audio-provider";
 import QuizDebugPanel from "./quiz-debug-panel";
 import { useQuizResult } from "../hooks/use-quiz-result";
@@ -76,7 +75,10 @@ const QuizContainer = () => {
                       
                       />
 
-        <section className="rounded-3xl  border border-[#E8C9A8] bg-gradient-to-b from-[#FFFCF6] to-[#F8E8D4] p-6 shadow-sm sm:p-6">
+        <section className="rounded-3xl  border border-[#E8C9A8]  bg-gradient-to-b
+    from-[#FBE8CC]
+    via-[#F7DFC0]
+    to-[#F2D2AC] p-6 shadow-sm sm:p-6">
           <img src="/question.png" className="object-contain w-20" />
           <span className="mb-4 inline-block rounded-full bg-[#FFF0E1] px-3 py-1 text-xs font-bold uppercase tracking-wide text-[#B8753F]">
             {t("headline.question")} {currentQuestionIndex + 1}
@@ -96,8 +98,8 @@ const QuizContainer = () => {
                   type="button"
                   onClick={() => selectAnswer(answer.id)}
                   className={`hover:cursor-pointer flex w-full items-center gap-4 rounded-xl border p-4 text-left transition-all ${isSelected
-                      ? "border-[#D78E55] bg-[#FFF0E1]"
-                      : "border-[#EADCCB] bg-[#FFFCF6] hover:border-[#D78E55] hover:bg-[#FFFAF5]"
+                      ? "border-[#D78E55] bg-[#FFF0E1]/25"
+                      : "border-[#EADCCB] bg-[#FFF0E1] hover:border-[#D78E55] hover:bg-[#FFFAF5]/50"
                     }`}
                 >
                   <CookieBadge>{String.fromCharCode(65 + index)}</CookieBadge>
