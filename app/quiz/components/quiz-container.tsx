@@ -133,7 +133,7 @@ const QuizContainer = () => {
           />
         </div>
       </div>
-      <QuizDebugPanel scores={scores} answers={answers} />
+      <QuizDebugPanel scores={scores} answers={answers} currentQuestionId={currentQuestion.id}/>
    </MainLayout>
   );
 };

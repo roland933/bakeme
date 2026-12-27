@@ -9,27 +9,24 @@ export const questions: QuizQuestion[] = [
         id: "a",
         textKey: "q1.answers.a",
         scores: {
-          croissant: 1,
           almas_retes: 2,
-          makos_retes: 1,
+          turos_taska: 1,
         },
       },
       {
         id: "b",
         textKey: "q1.answers.b",
         scores: {
-          kakaos_csiga: 1,
-          sajtos_stangli: 2,
-          lekvaros_bukta: 1,
+          lekvaros_bukta: 2,
+          croissant: 1,
         },
       },
       {
         id: "c",
         textKey: "q1.answers.c",
         scores: {
-          kakaos_csiga: 2,
-          pogacsa: 1,
-          turos_taska: 1,
+          pogacsa: 2,
+          kakaos_csiga: 1,
         },
       },
       {
@@ -37,9 +34,7 @@ export const questions: QuizQuestion[] = [
         textKey: "q1.answers.d",
         scores: {
           croissant: 2,
-          makos_retes: 1,
-          sajtos_stangli: 1,
-          lekvaros_bukta: 2,
+          lekvaros_bukta: 1,
         },
       },
     ],
@@ -52,36 +47,32 @@ export const questions: QuizQuestion[] = [
         id: "a",
         textKey: "q2.answers.a",
         scores: {
+          pogacsa: 2,
           croissant: 1,
-          pogacsa: 1,
-          almas_retes: 1,
         },
       },
       {
         id: "b",
         textKey: "q2.answers.b",
         scores: {
-          kakaos_csiga: 2,
           turos_taska: 2,
-          makos_retes: 1,
+          kakaos_csiga: 1,
         },
       },
       {
         id: "c",
         textKey: "q2.answers.c",
         scores: {
-          kakaos_csiga: 1,
           almas_retes: 2,
-          sajtos_stangli: 1,
+          pogacsa: 1,
         },
       },
       {
         id: "d",
         textKey: "q2.answers.d",
         scores: {
-          croissant: 1,
-          pogacsa: 2,
           lekvaros_bukta: 2,
+          kakaos_csiga: 1,
         },
       },
     ],
@@ -94,36 +85,32 @@ export const questions: QuizQuestion[] = [
         id: "a",
         textKey: "q3.answers.a",
         scores: {
+          almas_retes: 2,
           croissant: 1,
-          kakaos_csiga: 2,
-          almas_retes: 1,
         },
       },
       {
         id: "b",
         textKey: "q3.answers.b",
         scores: {
-          kakaos_csiga: 1,
-          turos_taska: 1,
-          almas_retes: 1,
-          makos_retes: 2,
+          kakaos_csiga: 2,
+          makos_retes: 1,
         },
       },
       {
         id: "c",
         textKey: "q3.answers.c",
         scores: {
-          croissant: 1,
           pogacsa: 2,
-          lekvaros_bukta: 2,
+          makos_retes: 1,
         },
       },
       {
         id: "d",
         textKey: "q3.answers.d",
         scores: {
-          kakaos_csiga: 2,
           sajtos_stangli: 2,
+          kakaos_csiga: 1,
         },
       },
     ],
@@ -136,37 +123,32 @@ export const questions: QuizQuestion[] = [
         id: "a",
         textKey: "q4.answers.a",
         scores: {
-          kakaos_csiga: 2,
-          turos_taska: 1,
           makos_retes: 2,
+          kakaos_csiga: 1,
         },
       },
       {
         id: "b",
         textKey: "q4.answers.b",
         scores: {
-          kakaos_csiga: 1,
           sajtos_stangli: 2,
+          croissant: 1,
         },
       },
       {
         id: "c",
         textKey: "q4.answers.c",
         scores: {
-          kakaos_csiga: 1,
           turos_taska: 2,
           almas_retes: 1,
-          makos_retes: 1,
         },
       },
       {
         id: "d",
         textKey: "q4.answers.d",
         scores: {
-          croissant: 1,
-          pogacsa: 2,
-          sajtos_stangli: 1,
-          lekvaros_bukta: 2,
+          sajtos_stangli: 2,
+          lekvaros_bukta: 1,
         },
       },
     ],
@@ -187,9 +169,8 @@ export const questions: QuizQuestion[] = [
         id: "b",
         textKey: "q5.answers.b",
         scores: {
-          kakaos_csiga: 1,
-          turos_taska: 2,
           makos_retes: 2,
+          kakaos_csiga: 1,
         },
       },
       {
@@ -197,16 +178,13 @@ export const questions: QuizQuestion[] = [
         textKey: "q5.answers.c",
         scores: {
           pogacsa: 2,
-          almas_retes: 1,
-          lekvaros_bukta: 2,
+          croissant: 1,
         },
       },
       {
         id: "d",
         textKey: "q5.answers.d",
         scores: {
-          croissant: 1,
-          kakaos_csiga: 2,
           sajtos_stangli: 2,
           lekvaros_bukta: 1,
         },
@@ -221,38 +199,32 @@ export const questions: QuizQuestion[] = [
         id: "a",
         textKey: "q6.answers.a",
         scores: {
-          pogacsa: 1,
-          turos_taska: 1,
-          almas_retes: 2,
-          sajtos_stangli: 1,
+          turos_taska: 2,
+          almas_retes: 1,
         },
       },
       {
         id: "b",
         textKey: "q6.answers.b",
         scores: {
-          croissant: 1,
-          makos_retes: 2,
-          sajtos_stangli: 1,
+          croissant: 2,
+          makos_retes: 1,
         },
       },
       {
         id: "c",
         textKey: "q6.answers.c",
         scores: {
-          kakaos_csiga: 1,
-          turos_taska: 2,
+          makos_retes: 2,
           almas_retes: 1,
-          makos_retes: 1,
         },
       },
       {
         id: "d",
         textKey: "q6.answers.d",
         scores: {
-          kakaos_csiga: 1,
           pogacsa: 2,
-          lekvaros_bukta: 2,
+          lekvaros_bukta: 1,
         },
       },
     ],
@@ -275,26 +247,22 @@ export const questions: QuizQuestion[] = [
         scores: {
           kakaos_csiga: 2,
           sajtos_stangli: 1,
-          lekvaros_bukta: 1,
         },
       },
       {
         id: "c",
         textKey: "q7.answers.c",
         scores: {
-          pogacsa: 2,
           turos_taska: 2,
-          lekvaros_bukta: 1,
+          pogacsa: 1,
         },
       },
       {
         id: "d",
         textKey: "q7.answers.d",
         scores: {
-          croissant: 2,
-          kakaos_csiga: 1,
-          makos_retes: 1,
           sajtos_stangli: 2,
+          croissant: 1,
         },
       },
     ],
@@ -308,7 +276,7 @@ export const questions: QuizQuestion[] = [
         textKey: "q8.answers.a",
         scores: {
           almas_retes: 2,
-          makos_retes: 2,
+          makos_retes: 1,
         },
       },
       {
@@ -316,28 +284,23 @@ export const questions: QuizQuestion[] = [
         textKey: "q8.answers.b",
         scores: {
           kakaos_csiga: 2,
-          makos_retes: 1,
-          sajtos_stangli: 2,
+          sajtos_stangli: 1,
         },
       },
       {
         id: "c",
         textKey: "q8.answers.c",
         scores: {
-          croissant: 1,
-          kakaos_csiga: 1,
-          pogacsa: 1,
           lekvaros_bukta: 2,
+          makos_retes: 1,
         },
       },
       {
         id: "d",
         textKey: "q8.answers.d",
         scores: {
-          croissant: 1,
-          almas_retes: 2,
-          makos_retes: 1,
-          sajtos_stangli: 1,
+          croissant: 2,
+          almas_retes: 1,
         },
       },
     ],
