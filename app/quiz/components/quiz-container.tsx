@@ -8,10 +8,10 @@ import QuizResult from "./quiz-result";
 import { useTranslations } from "next-intl";
 import { useAudio } from "@/components/providers/audio-provider";
 import QuizDebugPanel from "./quiz-debug-panel";
-import { useQuizResult } from "../hooks/use-quiz-result";
 import QuizProgress from "./quiz-progress";
 import QuizHeader from "./quiz-header";
 import MainLayout from "@/components/layout/MainLayout";
+import { calculateQuizScores } from "../lib/calculate-quiz-scores";
 
 const QuizContainer = () => {
 
@@ -54,7 +54,7 @@ const QuizContainer = () => {
     }
   };
 
-  const { scores } = useQuizResult(answers);
+  const scores = calculateQuizScores(answers);
 
 
   if (isCompleted) {

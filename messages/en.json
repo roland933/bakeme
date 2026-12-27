@@ -107,7 +107,15 @@
     "result": {
       "badge": "YOUR PASTRY PERSONALITY",
       "title": "We found your pastry match!",
-      "restart": "Take the quiz again"
+      "restart": "Take the quiz again",
+      "download": "Download"
+    },
+     "headline":{
+      "question": "Question"
+    },
+    "navigation":{
+      "back":"Back",
+      "next":"Next"
     }
   },
   "Pastries": {
