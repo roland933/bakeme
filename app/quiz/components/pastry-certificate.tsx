@@ -40,7 +40,7 @@ const PastryCertificate = ({
         <img
           src={pastry.image}
           alt={pastry.name}
-          className="mx-auto h-64 w-64 object-contain"
+          className="mx-auto h-84 w-84 object-contain"
         />
 
         <p className="mt-4 text-xl font-bold text-[#B8753F]">

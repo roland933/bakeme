@@ -10,6 +10,7 @@
     "sweet": "Sweet",
     "motto": "Let's find out"
   },
+
   "Features": {
     "questions": "Fun questions",
     "questionsDescription": "Answer quirky questions about your personality.",
@@ -124,7 +125,8 @@
     "navigation":{
       "back":"Back",
       "next":"Next"
-    }
+    },
+      "exit": "Exit"
   },
   "Pastries": {
     "croissant": {

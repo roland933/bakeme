@@ -10,6 +10,7 @@
     "sweet": "Édes",
     "motto": "Derítsük ki"
   },
+  
   "Features": {
     "questions": "Vidám kérdések",
     "questionsDescription": "Válaszolj a személyiségeddel kapcsolatos érdekes kérdésekre.",
@@ -125,7 +126,8 @@
     "navigation":{
       "back":"Vissza",
       "next":"Következő"
-    }
+    },
+    "exit": "Kilépés"
   },
   "Pastries": {
     "croissant": {

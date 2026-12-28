@@ -12,6 +12,7 @@ import QuizButton from "@/components/shared/quiz-button";
 import CertificateDialog from "./certificate-dialog";
 import { useAudio } from "@/components/providers/audio-provider";
 import MainLayout from "@/components/layout/MainLayout";
+import ExitButton from "@/app/quiz/components/exit-button";
 
 interface QuizResultProps {
   answers: QuizAnswer[];
@@ -169,6 +170,11 @@ const QuizResult = ({ answers, onRestart }: QuizResultProps) => {
             variant="caramel"
             className="px-3 py-2 text-xs sm:px-5 sm:py-3 sm:text-base"
           />
+
+          <ExitButton
+              
+              />
+
         </div>
 
         {winningPastries[0] && (
