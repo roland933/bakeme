@@ -29,7 +29,14 @@
     "close": "Bezárás",
     "certificateTitle": "OFFICIAL PASTRY ID",
     "subtitle": "DISCOVER YOUR PASTRY PERSONALITY",
-    "footer": "Made with love by BakeMe"
+    "footer": "Made with love by BakeMe",
+     "share": "Megosztás",
+    "sharing": "Előkészítés...",
+      "copied": "Kép másolva!",
+  "copyImage": "Kép másolása",
+      "shareTitle": "Az én BakeMe személyiségem",
+      "shareText": "Én egy {pastry} vagyok! Te milyen péksüti lennél? Próbáld ki a BakeMe kvízt!",
+      "linkCopied": "Link másolva!"
 },
   "Quiz": {
     "q1": {
@@ -109,6 +116,8 @@
       "title": "Megvan, melyik péksüti vagy!",
       "restart": "Új kvíz kitöltése",
       "download": "Igazolvány letöltése"
+     
+
     },
     "headline":{
       "question": "Kérdés"

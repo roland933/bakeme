@@ -29,7 +29,14 @@
     "close": "Close",
     "certificateTitle": "OFFICIAL PASTRY ID",
     "subtitle": "DISCOVER YOUR PASTRY PERSONALITY",
-    "footer": "Made with love by BakeMe"
+    "footer": "Made with love by BakeMe",
+    "share": "Share",
+    "sharing": "Preparing...",
+      "copied": "Image copied!",
+  "copyImage": "Copy image",
+      "shareTitle": "My BakeMe personality",
+      "shareText": "I'm a {pastry}! What pastry would you be? Take the BakeMe quiz!",
+      "linkCopied": "Link copied!"
 },
   "Quiz": {
     "q1": {
@@ -108,7 +115,8 @@
       "badge": "YOUR PASTRY PERSONALITY",
       "title": "We found your pastry match!",
       "restart": "Take the quiz again",
-      "download": "Download"
+      "download": "Download certificate"
+      
     },
      "headline":{
       "question": "Question"
