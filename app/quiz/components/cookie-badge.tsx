@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import type { ReactNode, CSSProperties } from "react";
 
 interface CookieBadgeProps {
   children: ReactNode;
@@ -14,9 +14,11 @@ const CookieBadge = ({
   return (
     <span
       className={`cookie-badge ${className}`}
-      style={{ width: size, height: size }}
+      style={{ "--cookie-size": `${size}px` } as CSSProperties}
     >
-      <span className="cookie-badge__inner r" style={{ fontSize: size * 0.4 }}>{children}</span>
+      <span className="cookie-badge__inner r">
+        {children}
+      </span>
     </span>
   );
 };

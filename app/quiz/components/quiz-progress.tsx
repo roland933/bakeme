@@ -50,13 +50,10 @@ const QuizProgress = ({ progress, isFinishing }: Props) => {
     px-1
     text-xs font-bold text-[#80543A]
     sm:h-8 sm:min-w-[52px]
-    sm:rounded-xl
-    sm:border sm:border-[#C58A43]
-    sm:bg-gradient-to-b
-    sm:from-[#F9D18B] sm:via-[#EBAE55] sm:to-[#D58A35]
+
     sm:px-2 sm:text-sm
     sm:text-[#704326]
-    sm:shadow-[0_2px_0_#A96832,0_3px_5px_rgba(105,65,35,0.15)]
+  
   "
 >
   {Math.round(progress)}%

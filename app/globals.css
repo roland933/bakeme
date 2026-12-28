@@ -151,13 +151,26 @@ h4 {
 }
 
 
+@media (min-width: 640px) {
+  .cookie-badge {
+    width: var(--cookie-size);
+    height: var(--cookie-size);
+  }
+
+  .cookie-badge__inner {
+    font-size: calc(var(--cookie-size) * 0.4);
+  }
+}
+
+
 .cookie-badge {
   position: relative;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-
+   width: min(var(--cookie-size), 36px);
+  height: min(var(--cookie-size), 36px);
   background-image: url("/cookie-bg.png");
   background-position: center;
   background-repeat: no-repeat;
@@ -176,6 +189,7 @@ h4 {
   margin: 0;
   color: #70452d;
   font-weight: 800;
+   font-size: calc(min(var(--cookie-size), 36px) * 0.4);
 }
 
 

@@ -60,7 +60,7 @@ const QuizContainer = () => {
 
   return (
     <MainLayout>
-      <div className="mx-auto flex w-full max-w-2xl flex-col gap-3 sm:gap-5">
+    <div className="mx-auto flex w-full max-w-2xl flex-col gap-4 px-3 sm:gap-5 sm:px-0">
 
         <QuizHeader isPlaying={isPlaying} onClick={toggleBackground} />
 
