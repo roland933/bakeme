@@ -133,7 +133,13 @@ const QuizContainer = () => {
           />
         </div>
       </div>
-      <QuizDebugPanel scores={scores} answers={answers} currentQuestionId={currentQuestion.id}/>
+    {process.env.NEXT_PUBLIC_SHOW_QUIZ_DEBUG === "true" && (
+        <QuizDebugPanel
+          scores={scores}
+          answers={answers}
+          currentQuestionId={currentQuestion.id}
+        />
+      )}
    </MainLayout>
   );
 };
