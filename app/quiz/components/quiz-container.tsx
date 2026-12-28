@@ -51,6 +51,7 @@ const QuizContainer = () => {
 
   const scores = calculateQuizScores(answers);
 
+
   if (isCompleted) {
     return <QuizResult answers={answers} onRestart={restartQuiz} />;
   }

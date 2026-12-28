@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useCallback, useRef, useState } from "react";
 
 export const useSound = () => {
   const backgroundMusic = useRef<HTMLAudioElement | null>(null);
@@ -40,10 +40,14 @@ export const useSound = () => {
     }
   };
 
-  const stopBackground = () => {
-    backgroundMusic.current?.pause();
-    setIsPlaying(false);
-  };
+ const stopBackground = useCallback(() => {
+  if (backgroundMusic.current) {
+    backgroundMusic.current.pause();
+    backgroundMusic.current.currentTime = 0;
+  }
+
+  setIsPlaying(false);
+}, []);
 
   const playConfetti = () => {
     const audio = getConfettiSound();
