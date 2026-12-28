@@ -5,19 +5,18 @@ type Props = {
 
 const QuizProgress = ({ progress, isFinishing }: Props) => {
   return (
-    <div className="mx-auto flex w-full max-w-[94%] items-center gap-3">
-      <div className="relative mr-6 flex-1">
-      
+    <div className="mx-auto flex w-[calc(100%-3rem)] items-center gap-2 sm:w-full sm:max-w-[94%] sm:gap-3">
+      <div className="relative mr-5 flex-1 sm:mr-6">
         <div
           className="
-            relative h-5 overflow-hidden rounded-full
+            relative h-4 overflow-hidden rounded-full
             border-2 border-[#C58A43]
             bg-gradient-to-b from-[#E8BC7E] via-[#D9A15D] to-[#C68A49]
             p-[2px]
             shadow-[inset_0_2px_4px_rgba(105,65,35,0.25),0_2px_3px_rgba(105,65,35,0.12)]
+            sm:h-5
           "
         >
-         
           <div
             className="
               h-full rounded-full
@@ -29,13 +28,15 @@ const QuizProgress = ({ progress, isFinishing }: Props) => {
           />
         </div>
 
-       
         <img
           src="/progress.png"
           alt=""
-          className={`absolute top-1/2 z-20 h-12 w-12 object-contain transition-all duration-[2200ms] ease-out ${
-            isFinishing ? "snail-pulse" : ""
-          }`}
+          className={`
+            absolute top-1/2 z-20 h-10 w-10 object-contain
+            transition-all duration-[2200ms] ease-out
+            sm:h-12 sm:w-12
+            ${isFinishing ? "snail-pulse" : ""}
+          `}
           style={{
             left: `${progress}%`,
             transform: "translate(-50%, -50%)",
@@ -43,17 +44,15 @@ const QuizProgress = ({ progress, isFinishing }: Props) => {
         />
       </div>
 
-     
       <span
         className="
-          flex h-8 min-w-[52px] shrink-0
+          flex h-7 min-w-[46px] shrink-0
           items-center justify-center
-          rounded-xl
-          border border-[#C58A43]
+          rounded-xl border border-[#C58A43]
           bg-gradient-to-b from-[#F9D18B] via-[#EBAE55] to-[#D58A35]
-          px-2
-          text-sm font-extrabold text-[#704326]
+          px-2 text-xs font-extrabold text-[#704326]
           shadow-[0_2px_0_#A96832,0_3px_5px_rgba(105,65,35,0.15)]
+          sm:h-8 sm:min-w-[52px] sm:text-sm
         "
       >
         {Math.round(progress)}%
