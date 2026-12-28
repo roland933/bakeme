@@ -72,6 +72,7 @@ export default function HeroSection() {
         <QuizButton
           type="Button"
           label={t("start")}
+          className="sm:text-lg"
           icon={
             <img
               src="/icons/next-arrow.png"
@@ -82,12 +83,12 @@ export default function HeroSection() {
           onClick={handleStartQuiz}
         />
 
-        <p className="mt-3 text-xs font-medium text-[#947254] sm:text-sm">
+        <p className="mt-3 ml-2 text-xs font-medium text-[#947254] sm:text-sm">
           {t("duration")}
         </p>
       </div>
 
-      {/* Hero image */}
+   
       <div
         className="
           relative mx-auto flex w-full max-w-[480px]
@@ -125,14 +126,17 @@ export default function HeroSection() {
             "
           />
 
-          {/* Sweet label */}
+          
           <div
             className="
               absolute -right-2 top-8
-              rounded-2xl bg-[#FFFCF6]
+              rounded-2xl 
+              rounded-2xl bg-[#EBCBA5]/70
+              backdrop-blur-[2px]
               px-2.5 py-1.5
               text-xs font-bold text-[#603B29]
-              shadow-md
+              shadow-sm
+                border border-[#D9B58D]
               sm:-right-3 sm:top-10 sm:px-3 sm:py-2 sm:text-sm
               lg:-right-6 lg:top-12
             "
@@ -147,14 +151,16 @@ export default function HeroSection() {
             </div>
           </div>
 
-          {/* Motto label */}
+        
           <div
             className="
               absolute -bottom-3 left-3
-              rounded-2xl bg-[#FFFCF6]
+              rounded-2xl bg-[#EBCBA5]/80
+              backdrop-blur-[2px]
+                border border-[#D9B58D]
               px-3 py-2
               text-xs font-bold text-[#603B29]
-              shadow-md
+              shadow-sm
               sm:-bottom-4 sm:left-6 sm:px-4 sm:py-3 sm:text-sm
               lg:left-8
             "
