@@ -4,6 +4,8 @@ import type { ReactNode } from "react";
 
 export type QuizButtonType = "Link" | "Button";
 export type QuizButtonVariant = "default" | "raspberry" | "caramel";
+export type QuizButtonSize = "default" | "compact";
+
 
 export interface QuizButtonProps {
   type: QuizButtonType;
@@ -27,10 +29,11 @@ const QuizButton = ({
   variant = "default",
   iconPosition="right",
   className = "",
-}: QuizButtonProps) => {
-  const baseStyles =
-    "hover:cursor-pointer relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-xl px-5 py-3 text-md font-semibold transition-all duration-200 active:scale-[0.98]";
 
+}: QuizButtonProps) => {
+
+const baseStyles =
+  "hover:cursor-pointer relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-xl px-3 py-2 text-sm font-semibold transition-all duration-200 active:scale-[0.98] sm:px-5 sm:py-3 sm:text-md";
   const variants: Record<QuizButtonVariant, string> = {
     default:
       "border border-[#E8C9A8] bg-gradient-to-b from-[#FFFCF6] to-[#F8E8D4] text-[#80543A] shadow-[0_3px_0_#D9B58F,0_5px_10px_rgba(105,65,35,0.10)] hover:brightness-[0.98]",
