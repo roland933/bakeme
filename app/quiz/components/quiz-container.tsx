@@ -12,6 +12,7 @@ import QuizProgress from "./quiz-progress";
 import QuizHeader from "./quiz-header";
 import MainLayout from "@/components/layout/MainLayout";
 import { calculateQuizScores } from "../lib/calculate-quiz-scores";
+import QuizSection from "./quiz-section";
 
 const QuizContainer = () => {
   const t = useTranslations("Quiz");
@@ -60,7 +61,7 @@ const QuizContainer = () => {
 
   return (
     <MainLayout>
-    <div className="mx-auto flex w-full max-w-2xl flex-col gap-4 px-3 sm:gap-5 sm:px-0">
+      <div className="mx-auto flex w-full max-w-2xl flex-col gap-4 px-3 sm:gap-5 sm:px-0">
 
         <QuizHeader isPlaying={isPlaying} onClick={toggleBackground} />
 
@@ -69,36 +70,11 @@ const QuizContainer = () => {
           isFinishing={isFinishing}
         />
 
-        <section
-          className="
-            rounded-3xl border border-[#E8C9A8]
-            bg-gradient-to-b from-[#FBE8CC] via-[#F7DFC0] to-[#F2D2AC]
-            p-4 shadow-sm
-            sm:p-6
-          "
+        <QuizSection
+          badge={`${t("headline.question")} ${currentQuestionIndex + 1}`}
+          title={currentQuestion.question}
         >
-          <img
-            src="/question.png"
-            className="w-14 object-contain sm:w-20"
-            alt=""
-          />
-
-          <span className="
-            mb-3 inline-block rounded-full bg-[#FFF0E1]
-            px-3 py-1 text-xs font-bold uppercase tracking-wide
-            text-[#B8753F] sm:mb-4
-          ">
-            {t("headline.question")} {currentQuestionIndex + 1}
-          </span>
-
-          <h2 className="
-            font-display text-xl font-semibold leading-snug
-            text-[#573B2C]
-            sm:text-3xl
-          ">
-            {currentQuestion.question}
-          </h2>
-
+          
           <div className="mt-5 flex flex-col gap-2.5 sm:mt-8 sm:gap-3">
             {currentQuestion.answers.map((answer, index) => {
               const isSelected = selectedAnswer === answer.id;
@@ -113,10 +89,9 @@ const QuizContainer = () => {
                     border p-3 text-left transition-all
                     hover:cursor-pointer
                     sm:gap-4 sm:p-4
-                    ${
-                      isSelected
-                        ? "border-[#D78E55] bg-[#FFF0E1]/25"
-                        : "border-[#EADCCB] bg-[#FFF0E1] hover:border-[#D78E55] hover:bg-[#FFFAF5]/50"
+                    ${isSelected
+                      ? "border-[#D78E55] bg-[#FFF0E1]/25"
+                      : "border-[#EADCCB] bg-[#FFF0E1] hover:border-[#D78E55] hover:bg-[#FFFAF5]/50"
                     }
                   `}
                 >
@@ -131,7 +106,7 @@ const QuizContainer = () => {
               );
             })}
           </div>
-        </section>
+        </QuizSection>
 
         <div className="flex items-center justify-center gap-2 pb-4 sm:pb-0">
           <QuizButton
