@@ -18,7 +18,7 @@ const QuizHeader = ({ isPlaying, onClick }: Props) => {
                 alt="BakeMe"
             />
 
-    <div className="absolute right-4 top-1/2 -translate-y-1/2 flex items-center sm:static sm:ml-auto gap-1 sm:mr-3 mr-2 sm:translate-y-0">
+    <div className="absolute right-4 top-1/2 -translate-y-1/2 flex items-center sm:static sm:ml-auto gap-2 sm:mr-5 mr-2 sm:translate-y-0">
 
             <HeaderActionButton 
                 onClick={onClick}

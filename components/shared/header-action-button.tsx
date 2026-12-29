@@ -27,7 +27,7 @@ const HeaderActionButton = ({
         src={`/icons/${icon}.png`}
         width={64}
         height={64}
-        className="h-11 w-11 object-contain sm:h-12 sm:w-12 scale-150"
+        className="h-8 w-8 object-contain sm:h-10 sm:w-10"
         alt=""
       />
     </button>
