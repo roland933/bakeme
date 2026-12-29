@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useLocale } from "next-intl";
@@ -32,7 +33,7 @@ export default function LanguageSwitcher() {
         rounded-full
         border border-[#D8B184]
         bg-gradient-to-b from-[#F5E5CE] to-[#E8D0B2]
-        p-1
+        p-0.5 sm:p-1
         shadow-[inset_0_1px_3px_rgba(105,65,35,0.12)]
       "
     >
@@ -54,8 +55,8 @@ export default function LanguageSwitcher() {
             className={`
               flex items-center gap-1
               rounded-full
-              px-2.5 py-1.5
-              text-xs font-bold
+              px-2 py-1
+              text-[11px] font-bold
               transition-all duration-200
               sm:gap-1.5 sm:px-3 sm:py-2 sm:text-sm
               hover:cursor-pointer
