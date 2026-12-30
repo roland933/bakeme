@@ -13,6 +13,8 @@ import QuizHeader from "./quiz-header";
 import MainLayout from "@/components/layout/MainLayout";
 import { calculateQuizScores } from "../lib/calculate-quiz-scores";
 import QuizSection from "./quiz-section";
+import { pastries } from "../data/pastries";
+import { useEffect } from "react";
 
 const QuizContainer = () => {
   const t = useTranslations("Quiz");
@@ -51,6 +53,18 @@ const QuizContainer = () => {
   };
 
   const scores = calculateQuizScores(answers);
+
+  useEffect(() => {
+  const isLastQuestion =
+    currentQuestionIndex === totalQuestions - 1;
+
+  if (!isLastQuestion) return;
+
+  pastries.forEach((pastry) => {
+    const image = new window.Image();
+    image.src = pastry.image;
+  });
+}, [currentQuestionIndex, totalQuestions]);
 
 
   if (isCompleted) {

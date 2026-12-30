@@ -119,7 +119,7 @@ const QuizResult = ({ answers, onRestart }: QuizResultProps) => {
                 src={pastry.image}
                 alt={pastry.name}
                 fill
-                sizes="(max-width: 640px) 80vw, 256px"
+               sizes="(max-width: 640px) 80vw, 384px"
                 className="object-contain"
                 priority
               />
