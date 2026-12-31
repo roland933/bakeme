@@ -1,3 +1,4 @@
+
 import { useFeatures } from "../hooks/features";
 
 export default function FeaturesSection() {
@@ -22,19 +23,28 @@ export default function FeaturesSection() {
               key={title}
               className="flex w-full max-w-sm flex-col items-center text-center lg:flex-1"
             >
-              <div className="mb-2 flex size-12 items-center justify-center sm:size-14">
+
+              <div className="mb-2 flex h-14 w-14 shrink-0 items-center justify-center">
                 <img
                   src={imageSrc}
-                  className="size-full object-contain"
+                  className="h-full w-full object-contain"
                   alt={title}
                 />
               </div>
 
-              <h3 className="text-base font-bold text-[#603B29] sm:text-lg">
-                {title}
-              </h3>
 
-              <p className="mt-1.5 max-w-xs text-sm leading-relaxed text-[#806047] sm:text-[13px] lg:text-base">
+              <div className="flex h-8 items-center justify-center">
+                <h3 className="text-base font-bold text-[#603B29] sm:text-lg">
+                  {title}
+                </h3>
+              </div>
+
+
+              <p className="
+  mt-1.5 flex min-h-[3.75rem] max-w-xs items-start justify-center
+  text-sm leading-relaxed text-[#806047]
+  sm:min-h-[3.75rem] sm:text-[13px] lg:text-base
+">
                 {description}
               </p>
             </div>

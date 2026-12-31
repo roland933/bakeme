@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { toPng, toBlob } from "html-to-image";
 import { useTranslations } from "next-intl";
 
@@ -155,6 +155,12 @@ const CertificateDialog = ({
       : isNativeShareSupported
         ? t("share")
         : t("copyImage");
+  
+  useEffect(() => {
+    if(open) {
+      setDisplayName("")
+    }
+  },[open])
 
   return (
     <>

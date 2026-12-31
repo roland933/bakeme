@@ -15,7 +15,7 @@ export const useFeatures = () => {
     },
     {
       icon: Sparkles,
-      imageSrc:"/icons/spark.png",
+      imageSrc:"/icons/spark2.png",
       title: t("result"),
       description: t("resultDescription"),
     },
